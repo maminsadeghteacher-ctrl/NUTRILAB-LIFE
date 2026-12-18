@@ -20,7 +20,7 @@
 | حوزه | نتیجه |
 |---|---:|
 | آزمون مفسر Node.js | 22 PASS |
-| آزمون بانک/سازنده/Schema Python | 6 PASS |
+| آزمون بانک/سازنده/Schema Python | 6 PASS |\n| آزمون‌های سازگاری B0 | 11 PASS در fixture؛ 1 SKIP محلی، CI کامل PASS |
 | شکست آزمون محلی | 0 |
 | رکورد NRV برچسب‌گذاری | 27 |
 | مقدار مرجع کفایت در شش نظام قبلی | 0 |
@@ -29,6 +29,6 @@
 
 ## محدودیت‌ها
 
-ZIP اصلی 0.14.27 در این نوبت ارائه نشده و فقط فایل SHA-256 و سند 16.9-C دریافت شد. بنابراین این کار در HTML برنامه ادغام نشده و نسخه 0.14.28 Portable ساخته نشده است. اجرای GitHub Actions پس از commit باید جداگانه بررسی شود. Windows PowerShell، Edge/Chrome دسکتاپ و USB در این محیط آزمایش نشده‌اند.
+ZIP اصلی 0.14.27 در این نوبت ارائه نشده و فقط فایل SHA-256 و سند 16.9-C دریافت شد. بنابراین این کار در HTML برنامه ادغام نشده و نسخه 0.14.28 Portable ساخته نشده است. هر دو GitHub Actions روی commit `1aeae9ba907c380f6cd6645918ecb1428c545afd` موفق شدند: [Workflow جدید بانک/مفسر](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50363145220) و [Workflow سازگاری B0](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50363145276). Windows PowerShell، Edge/Chrome دسکتاپ و USB در این محیط آزمایش نشده‌اند.
 
-**حکم:** بسته توسعه 16.10-B-alpha در سطح آزمون محلی آماده است؛ CI و پذیرش دسکتاپ باز هستند.
+**حکم:** بسته توسعه 16.10-B-alpha در سطح داده/Schema و CI مخزن PASS است؛ ادغام HTML و پذیرش واقعی دسکتاپ/USB همچنان باز هستند.
