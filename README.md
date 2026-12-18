@@ -27,10 +27,10 @@ GitHub Actions workflow **Build offline food and exercise databases** downloads 
 - Free Exercise DB: https://github.com/yuhonas/free-exercise-db — exercise text under Unlicense.
 - CIQUAL 2025 is a planned additional source and will only be included with its attribution/license text and original source version.
 
-## Verified data build — 2026-12-18
-The latest successful GitHub Actions build (commit 60ff5aab2ef11670660a03a296be43d68b8d3439, run [50309384205](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50309384205)) produced 12,753 unique unbranded USDA records: 424 Foundation, 7,005 SR Legacy and 5,324 FNDDS. The app's external SR/FNDDS search index contains 12,329 rows in 125 gzip shards; Foundation remains a separate 424-row first-run seed to avoid duplicates. The exercise library contains 887 records. The Persian food dictionary has 332 matching patterns; these are not food-record counts. CI passed 10 dictionary/normalizer tests and the build/integrity steps.
+## Verified data build and portable application — 2026-12-18
+The latest successful GitHub Actions build after named-brand filter updates (commit 355002e1ab2e149ff0fe604202dcfaeaa85348c7, run [50313304851](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50313304851)) produced **12,480 unique unbranded USDA food records**: 424 Foundation, 6,793 SR Legacy and 5,263 FNDDS. The generated source pack contains 126 source JSON shards. The portable app's embedded SR/FNDDS search index contains 12,056 rows in 121 gzip shards; Foundation is a separate 424-row seed. The exercise library contains 887 records. The Persian food dictionary has 332 matching patterns; these are not food-record counts. CI passed the dictionary/normalizer tests and build/integrity steps.
 
-The full NUTRILAB-LIFE-Portable-0.14.20.zip is a separately assembled PC-only application package delivered as a conversation artifact; it is not a GitHub Release asset. Its SHA-256 is e8c1927b275e531ee513e170e21d10138b85a219da7b714b908ff84db7237e3f.
+The full NUTRILAB-LIFE-Portable-0.14.21.zip is a separately assembled PC-only application package delivered as a conversation artifact; it is not a GitHub Release asset. Its SHA-256 is `e2fdb4f2a5d33b435c638b7c677d3de190db64b5c92475cde650540776588c4f`. It contains the partial Stage 16.10-A dashboard and metadata-only nutrient reference registry; internal Schema remains 8.
 
 ## Project roadmap
 
