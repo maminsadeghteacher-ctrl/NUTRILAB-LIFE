@@ -28,3 +28,10 @@ GitHub Actions workflow **Build offline food and exercise databases** downloads 
 ## Project roadmap
 
 The staged Persian roadmap, deliverables, acceptance criteria, repository layout and per-stage handoff protocol are maintained in [`docs/ROADMAP_FA.md`](docs/ROADMAP_FA.md).
+
+## Permanent product principles
+- **PC desktop only:** Windows PC is the sole official runtime and acceptance platform. Microsoft Edge and Google Chrome desktop are the target browsers. Android, iOS and phones are outside product scope.
+- Portable, offline-first operation; no network dependency at runtime.
+- User profiles and personal records stay local and must never be committed to this public repository.
+- Branded packaged-food products are excluded; scientific data must preserve source IDs, licensing and missing-value semantics.
+- The in-app page **اصول ثابت محصول** and [docs/PRODUCT_PRINCIPLES_FA.md](docs/PRODUCT_PRINCIPLES_FA.md) are the permanent policy references.
