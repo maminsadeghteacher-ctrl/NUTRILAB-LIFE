@@ -14,6 +14,7 @@ on:
     paths:
       - ".github/workflows/build-offline-databanks.yml"
       - "Tools/build_offline_databanks.py"
+      - "Tools/build_food_index.py"
       - "DataPacks/Exercises/free-exercise-db.fa.json"
       - "Tools/food-fa-aliases.json"
 
