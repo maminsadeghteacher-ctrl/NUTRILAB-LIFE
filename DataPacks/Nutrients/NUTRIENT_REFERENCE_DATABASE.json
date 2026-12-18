@@ -1,7 +1,7 @@
 {
   "format": "nutrilab.nutrient-reference-database",
   "schemaVersion": "1.0.0",
-  "datasetVersion": "0.1.1-alpha",
+  "datasetVersion": "0.1.2-alpha",
   "generatedAt": "2026-12-18T16:31:00Z",
   "referenceSystems": [
     {
@@ -58,5 +58,351 @@
     "This dataset is separate from application Schema 8 and does not change user profiles or diary records.",
     "Numeric values require exact nutrient chapter/opinion, population group, applicable chemical form, unit, methodology, update status and redistribution rights.",
     "EFSA sourcePageReviewDate records the topic page review timestamp and is not a publication date."
-  ]
+  ],
+  "nativeReferenceTypeCatalog": [
+    {
+      "scheme": "US_DRI",
+      "type": "EAR",
+      "labelEn": "Estimated Average Requirement",
+      "labelFa": "نیاز متوسط برآوردشده",
+      "interpretation": "Reference intake estimated to meet the requirement of half of healthy people in a defined group; use for appropriate probability/requirement assessment, not as a universal personal target.",
+      "mustNotAlias": [
+        "AR",
+        "RDA",
+        "PRI"
+      ]
+    },
+    {
+      "scheme": "US_DRI",
+      "type": "RDA",
+      "labelEn": "Recommended Dietary Allowance",
+      "labelFa": "مقدار توصیه‌شده غذایی",
+      "interpretation": "Intake sufficient for nearly all healthy people in a defined group; intake below RDA alone does not establish inadequacy.",
+      "mustNotAlias": [
+        "PRI",
+        "AI",
+        "EAR"
+      ]
+    },
+    {
+      "scheme": "US_DRI",
+      "type": "AI",
+      "labelEn": "Adequate Intake",
+      "labelFa": "دریافت کافی برآوردی",
+      "interpretation": "Used when evidence is insufficient to establish an EAR/RDA; intake below AI alone does not quantify probability of inadequacy.",
+      "mustNotAlias": [
+        "RDA",
+        "PRI"
+      ]
+    },
+    {
+      "scheme": "US_DRI",
+      "type": "UL",
+      "labelEn": "Tolerable Upper Intake Level",
+      "labelFa": "حد بالای قابل تحمل دریافت",
+      "interpretation": "Highest average daily intake likely to pose no risk for nearly all people in the defined group; not a target or recommended minimum.",
+      "mustNotAlias": [
+        "RDA",
+        "AI"
+      ]
+    },
+    {
+      "scheme": "EFSA",
+      "type": "AR",
+      "labelEn": "Average Requirement",
+      "labelFa": "نیاز متوسط",
+      "interpretation": "Average requirement for a defined population group; preserve EFSA AR as AR and do not silently relabel as US EAR.",
+      "mustNotAlias": [
+        "EAR"
+      ]
+    },
+    {
+      "scheme": "EFSA",
+      "type": "PRI",
+      "labelEn": "Population Reference Intake",
+      "labelFa": "دریافت مرجع جمعیت",
+      "interpretation": "Intake level likely to meet the needs of almost all healthy people in a defined group; preserve source population and methodology.",
+      "mustNotAlias": [
+        "RDA"
+      ]
+    },
+    {
+      "scheme": "EFSA",
+      "type": "AI",
+      "labelEn": "Adequate Intake",
+      "labelFa": "دریافت کافی",
+      "interpretation": "Used where evidence is insufficient to derive AR/PRI; do not infer inadequacy from intake below AI alone.",
+      "mustNotAlias": [
+        "RDA",
+        "PRI"
+      ]
+    },
+    {
+      "scheme": "EFSA",
+      "type": "RI",
+      "labelEn": "Reference Intake range for macronutrients",
+      "labelFa": "دامنه دریافت مرجع برای درشت‌مغذی‌ها",
+      "interpretation": "A range for macronutrient intake; not a single micronutrient target. Preserve whether expressed as percent of energy or another source-defined basis.",
+      "mustNotAlias": [
+        "RDA",
+        "AI"
+      ]
+    },
+    {
+      "scheme": "EFSA",
+      "type": "UL",
+      "labelEn": "Tolerable Upper Intake Level",
+      "labelFa": "حد بالای قابل تحمل دریافت",
+      "interpretation": "Upper safety level where established; not a target or minimum intake.",
+      "mustNotAlias": [
+        "RDA",
+        "AI"
+      ]
+    },
+    {
+      "scheme": "DGE_OEGE",
+      "type": "DGE_RECOMMENDED_INTAKE",
+      "labelEn": "Empfohlene Zufuhr",
+      "labelFa": "دریافت توصیه‌شده",
+      "interpretation": "Preserve DGE/ÖGE source category, population, assumptions and chapter method; do not automatically map to RDA or PRI.",
+      "mustNotAlias": [
+        "RDA",
+        "PRI"
+      ]
+    },
+    {
+      "scheme": "DGE_OEGE",
+      "type": "DGE_ESTIMATED_VALUE",
+      "labelEn": "Schätzwert",
+      "labelFa": "مقدار تخمینی",
+      "interpretation": "Preserve DGE/ÖGE estimated value and its evidence limitations; do not automatically map to AI.",
+      "mustNotAlias": [
+        "AI"
+      ]
+    },
+    {
+      "scheme": "DGE_OEGE",
+      "type": "DGE_GUIDELINE_VALUE",
+      "labelEn": "Richtwert",
+      "labelFa": "مقدار راهنما",
+      "interpretation": "Preserve the DGE/ÖGE guideline value and its source-specific use; do not force it into EAR/RDA/AI/RI.",
+      "mustNotAlias": [
+        "EAR",
+        "RDA",
+        "AI",
+        "PRI"
+      ]
+    },
+    {
+      "scheme": "DGE_OEGE",
+      "type": "UL",
+      "labelEn": "Tolerable Upper Intake Level (where separately defined)",
+      "labelFa": "حد بالای قابل تحمل (در صورت تعریف مستقل منبع)",
+      "interpretation": "Use only when the exact DGE/ÖGE chapter cites and defines the UL and its exposure scope; it is not a daily target.",
+      "mustNotAlias": [
+        "RDA",
+        "AI"
+      ]
+    }
+  ],
+  "sourceChapterCatalog": [
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Introduction and methodology",
+      "nutrients": [],
+      "derivationBasisYear": 2015,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Energy",
+      "nutrients": [
+        "calories"
+      ],
+      "derivationBasisYear": 2015,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Protein and indispensable amino acids",
+      "nutrients": [
+        "protein"
+      ],
+      "derivationBasisYear": 2017,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Fat and essential fatty acids",
+      "nutrients": [
+        "fat",
+        "omega3",
+        "omega6"
+      ],
+      "derivationBasisYear": 2000,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Carbohydrates",
+      "nutrients": [
+        "carbs"
+      ],
+      "derivationBasisYear": 2000,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Dietary fibre",
+      "nutrients": [
+        "fiber"
+      ],
+      "derivationBasisYear": 2021,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Alcohol (DGE position statement)",
+      "nutrients": [
+        "alcohol"
+      ],
+      "derivationBasisYear": 2024,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Fat-soluble vitamins A, D, E, K",
+      "nutrients": [
+        "vitaminA",
+        "vitaminD",
+        "vitaminE",
+        "vitaminK"
+      ],
+      "derivationBasisYears": {
+        "vitaminA": 2020,
+        "vitaminD": 2012,
+        "vitaminE": 2025,
+        "vitaminK": 2000
+      },
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Water-soluble vitamins",
+      "nutrients": [
+        "vitaminB1",
+        "vitaminB2",
+        "vitaminB3",
+        "vitaminB6",
+        "vitaminB9",
+        "vitaminB5",
+        "vitaminB7",
+        "vitaminB12",
+        "vitaminC"
+      ],
+      "derivationBasisYears": {
+        "vitaminB1": 2015,
+        "vitaminB2": 2015,
+        "vitaminB3": 2015,
+        "vitaminB6": 2019,
+        "vitaminB9": 2015,
+        "vitaminB5": 2021,
+        "vitaminB7": 2020,
+        "vitaminB12": 2018,
+        "vitaminC": 2015
+      },
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Water",
+      "nutrients": [
+        "water"
+      ],
+      "derivationBasisYear": 2000,
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Macroelements",
+      "nutrients": [
+        "sodium",
+        "potassium",
+        "calcium",
+        "phosphorus",
+        "magnesium"
+      ],
+      "derivationBasisYears": {
+        "sodium": 2016,
+        "potassium": 2016,
+        "calcium": 2013,
+        "phosphorus": 2024,
+        "magnesium": 2021
+      },
+      "status": "metadata-only"
+    },
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "edition": "3rd edition, 1st issue 2025",
+      "chapter": "Trace elements",
+      "nutrients": [
+        "iron",
+        "iodine",
+        "fluoride",
+        "zinc",
+        "selenium",
+        "copper",
+        "manganese",
+        "chromium",
+        "molybdenum"
+      ],
+      "derivationBasisYears": {
+        "iron": 2024,
+        "iodine": 2025,
+        "fluoride": 2024,
+        "zinc": 2019,
+        "selenium": 2015,
+        "copper": 2000,
+        "manganese": 2000,
+        "chromium": 2000,
+        "molybdenum": 2000
+      },
+      "status": "metadata-only"
+    }
+  ],
+  "rightsPolicy": {
+    "numericRedistributionDefault": "blocked-unless-explicitly-verified",
+    "requiredForValidatedValues": [
+      "licenseEvidenceUrl",
+      "licenseEvidenceDate",
+      "redistributionScope",
+      "rightsHolder",
+      "recordEvidenceUrl",
+      "exactSourcePage",
+      "sourceVersion",
+      "population",
+      "unit",
+      "methodology"
+    ],
+    "allowedRedistributionScopes": [
+      "public-domain",
+      "open-license",
+      "written-permission",
+      "official-api-terms"
+    ],
+    "metadataOnlySourcesMayContainNumericRecords": false,
+    "sourcePageOrFinderAccessIsNotRedistributionPermission": true,
+    "notes": "For public distribution, a numeric record must be supported by both exact scientific provenance and evidence that the specific numeric content may be redistributed in this application/package. Review-required is not approval."
+  }
 }
