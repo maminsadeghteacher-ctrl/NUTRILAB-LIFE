@@ -1,5 +1,5 @@
 # دفتر ثبت پرامپت‌ها و مشخصات NUTRILAB LIFE
-آخرین بازبینی: 2026-12-18 · نسخه برنامه: 0.14.21 · Schema: 8
+آخرین بازبینی: 2026-12-18 · نسخه برنامه: 0.14.23 · Schema: 8
 
 این فایل فهرست مرکزی پرامپت‌های کلان، مشخصات مرحله‌ها و اسناد اجرایی است. «ثبت سند» با «پیاده‌سازی» یکی نیست. اسناد مراحل 16.1 تا 16.8 در بسته Portable موجودند؛ دو Master Build Prompt جدید 16.9 و 16.10 به‌صورت کامل در مخزن GitHub نگهداری می‌شوند.
 
@@ -14,7 +14,7 @@
 | 16.7 | Life Analytics & Health Calendar | `docs/STAGE-16.7-HEALTH-CALENDAR-ANALYTICS.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
 | 16.8 | Design System, Muscle Map & UX | `docs/STAGE-16.8-MUSCLE-MAP.md` و `docs/STAGE-15.2-ACCESSIBILITY.md` در بسته Portable | نیمه‌کامل؛ ممیزی سراسری لازم |
 | 16.9 | AI Daily Import Studio | `docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md` و `docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md` | پرامپت و مشخصات ثبت شده؛ پیاده‌سازی یکپارچه باز |
-| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | فاز 16.10-A جزئی در 0.14.21؛ مرجع عددی و تحلیل کامل باز |
+| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | فاز A و بخشی از B در 0.14.23؛ نگاشت FDC به 66/73 رسیده؛ مرجع عددی و تحلیل کامل باز |
 | 17.0 | Comprehensive QA & Release 1.0 | `docs/ROADMAP_FA.md` و `docs/DEVICE-ACCEPTANCE-CHECKLIST_FA.md` | آغاز نشده؛ Windows PC/Edge/Chrome/USB باز |
 
 ## اسناد اصلی پرامپت
