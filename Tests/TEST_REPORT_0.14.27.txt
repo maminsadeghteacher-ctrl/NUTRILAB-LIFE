@@ -1,0 +1,42 @@
+NUTRILAB LIFE 0.14.27 — «دیدبان ورود روزانه»
+AUTOMATED TEST REPORT
+Date: 2026-12-18
+Internal Schema: 8
+Substage: 16.9-C — Preview, Inspector and Conflict Review
+Environment: Linux, Node.js v22.16.0 and Python 3
+
+FULL SUITE
+Command: bash Tests/test_syntax.sh
+Exit code: 0
+Test commands invoked: 52
+PASS outputs: 54
+Failures: 0
+JSON files parsed: 148
+JSON parse errors: 0
+JSON Schema meta-validation errors: 0
+
+STAGE 16.9-C
+- Three-pane preview and day selection UI contracts.
+- Summary, meal/food, sleep/hydration/supplement, workout and notes content contracts.
+- Data Integrity Inspector and date-scoped issue review.
+- Food candidate ranking is advisory; no name-only auto-match.
+- Branded and packaged food exclusion, including forced ineligible ID attempts.
+- Manual matching changes a cloned payload only; source payload remains byte-identical.
+- Duplicate/conflict classification for diary, hydration, sleep, supplement intake and measurements.
+- Null/missing values are not treated as numeric zero.
+- Conflict decision options remain session-only; no write/commit path is present.
+- Review helper source exactly matches the copy embedded in index.html.
+- Inline scripts remain inside the HTML body and before closing body/html tags.
+
+USERDATA
+16 baseline UserData files and 16 current files; missing 0, extra 0, changed 0 by SHA-256 relative to the 0.14.21 portable archive. No UserData or application HTML was published to public GitHub.
+
+RELEASE IDENTITY
+Persian name: دیدبان ورود روزانه
+Technical version: 0.14.27
+Schema: 8
+
+ACCEPTANCE BOUNDARIES
+Automated Linux/Node/Python evidence only. Windows PowerShell, actual Microsoft Edge Desktop, Google Chrome Desktop, folder permission round-trip and physical USB copy/save/reopen/restore were not performed. The prior Chromium/Playwright attempt was blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR), not a browser pass.
+
+Stage 16.9-C is complete at code and automated-test level. Stage 16.9-D Smart Merge/transaction/audit/undo and 16.9-E desktop hardening/acceptance remain open. Stage 16.9 overall and release 1.0 remain partial.
