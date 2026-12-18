@@ -227,10 +227,10 @@ NUTRILAB-LIFE/
 - گزارش مرحله: [STAGE-16.4-0.14.20_FA.md](STAGE-16.4-0.14.20_FA.md). گزارش انتشار: [RELEASE-0.14.20_FA.md](RELEASE-0.14.20_FA.md).
 
 
-### به‌روزرسانی اجرایی 16.10-B0 — «مرجع‌بان تغذیه» / بانک داده 0.1.3-alpha
+### به‌روزرسانی اجرایی 16.10-B0 — «مرجع‌بان تغذیه» / بانک داده 0.1.4-alpha
 
-- Health Canada DRI Tables، Nordic Nutrition Recommendations 2023 و NHMRC Australia/New Zealand NRVs به‌عنوان منابع نامزد در registry ثبت شدند. رکورد Open Government Portal مجوز OGL-Canada را اعلام می‌کند؛ مجوز امکان استفاده و بازتوزیع با انتساب دارد، اما حقوق اشخاص ثالث را مستثنا می‌کند. با توجه به ارجاع جدول‌ها به گزارش‌های National Academies، این منبع فعلاً `review-required / metadata-only` است.
+- سه منبع نامزد به registry افزوده شدند: Health Canada DRI Tables (`review-required / metadata-only` به‌علت استثنای حقوق ثالث در OGL-Canada)، Nordic Nutrition Recommendations 2023 (`unknown / metadata-only` چون مجوز اختصاصی این انتشار تصریح نشده) و NHMRC Australia/New Zealand NRVs (`review-required / metadata-only` چون بخش‌هایی از گزارش‌های National Academies با اجازه درج شده‌اند و حق استفاده مجدد نیاز به بررسی جدا دارد).
 - کاتالوگ نوع‌های EAR/RDA/AI/UL برای منبع OTHER/Health Canada جدا نگهداری می‌شود؛ نگاشت خودکار به EFSA AR/PRI یا دسته‌های DGE ممنوع است.
 - نسخه بانک 0.1.4-alpha؛ شش سیستم مرجع ثبت‌شده؛ تعداد رکوردهای عددی تأییدشده: **۰**؛ `records` عمداً خالی است.
-- اعتبارسنج مستقل و آزمون‌های اختصاصی برای schema، منشأ، حقوق بازتوزیع، جمعیت، نوع مرجع، شناسه تکراری و سازگاری منبع اضافه شد.
+- اعتبارسنج مستقل و آزمون‌های اختصاصی برای schema، منشأ، حقوق بازتوزیع، جمعیت، نوع مرجع، شناسه تکراری و سازگاری منبع اضافه شد. GitHub Actions run [50359547293](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50359547293) موفق بود: 12 آزمون PASS و اعتبارسنجی نهایی با 6 سیستم و صفر مقدار عددی تأییدشده.
 - این به‌روزرسانی فقط مخزن عمومی و لایه فراداده/اعتبارسنجی را تغییر می‌دهد؛ ادغام داخل HTML یا انتشار Portable در این نوبت انجام نشده است. پذیرش واقعی Windows/Edge/Chrome همچنان باز است.
