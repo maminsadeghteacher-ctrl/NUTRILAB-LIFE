@@ -1,23 +1,32 @@
 # دفتر ثبت پرامپت‌ها و مشخصات NUTRILAB LIFE
-آخرین بازبینی: 2026-12-18
+آخرین بازبینی: 2026-12-18 · نسخه برنامه: 0.14.21 · Schema: 8
 
-این فایل فهرست مرکزی پرامپت‌های کلان، مشخصات مرحله‌ها و اسناد اجرایی است. سند مرجع هر مرحله در مخزن نگهداری می‌شود؛ ماژول‌های موجود داخل بسته Portable نیز در زمان همگام‌سازی نسخه به GitHub منتقل یا به نسخه/مسیر دقیق ارجاع داده می‌شوند. هیچ سندی صرفاً با عنوان «پرامپت» بدون جایگاه مرحله، وابستگی و معیار پذیرش اجرا نمی‌شود.
+این فایل فهرست مرکزی پرامپت‌های کلان، مشخصات مرحله‌ها و اسناد اجرایی است. «ثبت سند» با «پیاده‌سازی» یکی نیست. اسناد مراحل 16.1 تا 16.8 در بسته Portable موجودند؛ دو Master Build Prompt جدید 16.9 و 16.10 به‌صورت کامل در مخزن GitHub نگهداری می‌شوند.
 
 | مرحله | عنوان | سند مرجع | وضعیت |
 |---|---|---|---|
-| 16.3 | Smart Nutrition Plate | docs داخلی بسته 0.14.20: `docs/STAGE-16.3-SMART-NUTRITION-PLATE.md` | پیاده‌سازی پایه موجود؛ پذیرش نهایی بخشی از مرحله‌های بعد |
-| 16.4 | Food Science Lab & Offline Data Center | `docs/ROADMAP_FA.md` و گزارش‌های 16.4 | بانک پایه موجود؛ ممیزی و تکمیل همچنان باز |
-| 16.5 | Meal Timeline & Interactive Kitchen | سند مرحله در بسته Portable: `docs/STAGE-16.5-MEAL-TIMELINE-KITCHEN.md` | پیاده‌سازی پایه موجود؛ ممیزی |
-| 16.6 | Sleep, Hydration & Supplements | سند مرحله در بسته Portable: `docs/STAGE-16.6-LIFE-SUPPORT.md` | پیاده‌سازی پایه موجود؛ ممیزی |
-| 16.7 | Life Analytics & Health Calendar | سند مرحله در بسته Portable: `docs/STAGE-16.7-HEALTH-CALENDAR-ANALYTICS.md` | پیاده‌سازی پایه موجود؛ ممیزی |
-| 16.8 | Design System & UX | اسناد طراحی/پذیرش در بسته Portable؛ مرجع نقشه راه | نیمه‌کامل |
-| 16.9 | AI Daily Import Studio | `docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md` و `docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md` | مشخصات ثبت شده؛ پیاده‌سازی باز |
-| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | مشخصات ثبت شده؛ ممیزی/معماری آغاز شده |
+| 16.1 | Human Body Explorer | `docs/STAGE-16.1-BODY-EXPLORER.md` در بسته Portable | پیاده‌سازی پایه؛ پذیرش جامع در 17.0 |
+| 16.2 | Life Pulse | `docs/STAGE-16.2-LIFE-PULSE.md` در بسته Portable | پیاده‌سازی پایه؛ پذیرش جامع در 17.0 |
+| 16.3 | Smart Nutrition Plate | `docs/STAGE-16.3-SMART-NUTRITION-PLATE.md` در بسته Portable | پیاده‌سازی پایه؛ پذیرش جامع در 17.0 |
+| 16.4 | Food Science Lab & Offline Data Center | `docs/ROADMAP_FA.md` و گزارش‌های 16.4 | بانک پایه موجود؛ مترادف‌ها، CIQUAL و پذیرش دسکتاپ باز |
+| 16.5 | Meal Timeline & Interactive Kitchen | `docs/STAGE-16.5-MEAL-TIMELINE-KITCHEN.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
+| 16.6 | Sleep, Hydration & Supplements | `docs/STAGE-16.6-LIFE-SUPPORT.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
+| 16.7 | Life Analytics & Health Calendar | `docs/STAGE-16.7-HEALTH-CALENDAR-ANALYTICS.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
+| 16.8 | Design System, Muscle Map & UX | `docs/STAGE-16.8-MUSCLE-MAP.md` و `docs/STAGE-15.2-ACCESSIBILITY.md` در بسته Portable | نیمه‌کامل؛ ممیزی سراسری لازم |
+| 16.9 | AI Daily Import Studio | `docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md` و `docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md` | پرامپت و مشخصات ثبت شده؛ پیاده‌سازی یکپارچه باز |
+| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | فاز 16.10-A جزئی در 0.14.21؛ مرجع عددی و تحلیل کامل باز |
+| 17.0 | Comprehensive QA & Release 1.0 | `docs/ROADMAP_FA.md` و `docs/DEVICE-ACCEPTANCE-CHECKLIST_FA.md` | آغاز نشده؛ Windows PC/Edge/Chrome/USB باز |
+
+## اسناد اصلی پرامپت
+- Stage 16.9: [متن کامل پرامپت](specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md) — دریافت JSON، قرارداد مستقل 1.0.0، Preview، Smart Merge، Audit Log و Rollback آفلاین.
+- Stage 16.10: [متن کامل پرامپت](specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md) — پایش دریافت، بانک مراجع، تفسیر علمی، تحلیل روند، پیشنهاد غذا، تعاملات و Biomarker.
+- اصول ثابت محصول: [PRODUCT_PRINCIPLES_FA.md](PRODUCT_PRINCIPLES_FA.md).
+- نقشه راه: [ROADMAP_FA.md](ROADMAP_FA.md).
 
 ## قواعد ثبت پرامپت‌های جدید
-1. پرامپت کامل در `docs/specs/` نگهداری شود؛ خلاصه اجرایی در `docs/STAGES/` قرار گیرد.
-2. شماره مرحله، وابستگی، نسخه مبنا، Schema، محدوده، خروجی و Done criteria ثبت شوند.
-3. وضعیت هر سند با وضعیت واقعی کد فرق دارد: «ثبت‌شده» به معنی «پیاده‌سازی‌شده» نیست.
-4. هنگام تکرار/توسعه یک قابلیت، سند قبلی حذف نشود؛ نسخه جدید یا تاریخچه تغییر ثبت شود.
-5. هیچ داده شخصی UserData در GitHub قرار نگیرد.
-6. پایان هر فاز باید Commit، تست واقعی، موارد اجرا‌نشده و گزارش تحویل ثبت کند.
+1. پرامپت کامل در `docs/specs/` نگهداری شود؛ خلاصه اجرایی، وابستگی‌ها و معیار پذیرش در `docs/STAGES/` قرار گیرد.
+2. شماره مرحله، نسخه مبنا، Schema، وابستگی، محدوده، خروجی و Done criteria ثبت شوند.
+3. وضعیت «ثبت‌شده»، «طراحی‌شده»، «پیاده‌سازی‌شده»، «آزمون‌شده» و «پذیرفته‌شده» از هم جدا باشند.
+4. اسناد قبلی حذف نشوند؛ اصلاحات مهم نسخه‌گذاری یا در تاریخچه تغییرات ثبت شوند.
+5. اطلاعات شخصی و UserData در GitHub عمومی قرار نمی‌گیرند.
+6. پایان هر فاز باید Commit، تست واقعی، موارد اجرا‌نشده و گزارش تحویل داشته باشد.
