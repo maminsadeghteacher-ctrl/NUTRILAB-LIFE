@@ -43,6 +43,8 @@ jobs:
           else
             python Tools/build_offline_databanks.py --out build/DataPacks
           fi
+      - name: Build Persian food search index
+        run: python Tools/build_food_index.py --data-dir build/DataPacks/Foods
       - name: Verify generated data pack
         run: |
           python - <<'PY'
@@ -50,6 +52,8 @@ jobs:
           m=json.loads(pathlib.Path("build/DataPacks/manifest.json").read_text(encoding="utf-8"))
           assert m["totalFoodRecords"] >= 12000, m
           assert m["exercises"]["records"] == 887, m
+          idx=json.loads(pathlib.Path("build/DataPacks/Foods/food-index.json").read_text(encoding="utf-8"))
+          assert idx["recordCount"] == idx["uniqueFdcIds"] and idx["recordCount"] >= 10000, idx
           assert not m["brandedProductsIncluded"], m
           assert list(pathlib.Path("build/DataPacks/Foods").glob("USDA_*.json"))
           print("PASS", m["totalFoodRecords"], "food rows;", m["totalFoodShards"], "shards; 887 exercises")
