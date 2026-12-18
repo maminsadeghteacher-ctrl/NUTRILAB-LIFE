@@ -32,9 +32,9 @@ def nval(row, nums):
             try: value=float(entry['amount'])
             except (TypeError,ValueError): return None
             unit=str(nutrient.get('unitName') or '').strip().lower()
-            if str(number) in ('208','958','957') and unit=='kcal': return None if value==0 else value
-            if str(number)=='268' and unit=='kj': return None if value==0 else value/4.184
-            if str(number) in ('203','204','205','205.2','291') and unit=='g': return None if value==0 else value
+            if str(number) in ('208','958','957') and unit=='kcal': return value
+            if str(number)=='268' and unit=='kj': return value/4.184
+            if str(number) in ('203','204','205','205.2','291') and unit=='g': return value
     return None
 
 def main():
@@ -58,11 +58,6 @@ def main():
             for key in ('synonyms','alternateNames','alternateDescriptions'):
                 for value in row.get(key) or []:
                     if isinstance(value,str) and value.strip() and not value.strip().isdigit() and value.strip()!=row.get('description'): synonyms.append(value.strip())
-            for key in ('foodAttributes','foodComponents'):
-                for attr in row.get(key) or []:
-                    if isinstance(attr,dict):
-                        value=attr.get('value') or attr.get('description')
-                        if isinstance(value,str) and value.strip() and len(value)<90 and not value.strip().isdigit(): synonyms.append(value.strip())
             quality_name=row.get('nutrilabNameFaQuality') or 'source-original'
             item={
                 'id':'fdc-'+fdc_id,'fdcId':fdc_id,'nameFa':name_fa,
