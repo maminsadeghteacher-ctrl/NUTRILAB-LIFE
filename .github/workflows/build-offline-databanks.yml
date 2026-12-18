@@ -1,0 +1,71 @@
+name: Build offline food and exercise databases
+
+on:
+  workflow_dispatch:
+    inputs:
+      include_foundation:
+        description: "Download Foundation Foods again (optional)"
+        required: false
+        default: "false"
+        type: choice
+        options: ["false", "true"]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/build-offline-databanks.yml"
+      - "Tools/build_offline_databanks.py"
+      - "DataPacks/Exercises/free-exercise-db.fa.json"
+      - "Tools/food-fa-aliases.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: offline-data-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install streaming JSON parser
+        run: python -m pip install --disable-pip-version-check ijson
+      - name: Build non-branded offline data packs
+        shell: bash
+        run: |
+          ARGS=()
+          if [ "\${{ github.event.inputs.include_foundation || 'false' }}" = "true" ]; then
+            ARGS+=(--include-foundation)
+          fi
+          python Tools/build_offline_databanks.py --out build/DataPacks "\${ARGS[@]}"
+      - name: Verify generated data pack
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          m=json.loads(pathlib.Path("build/DataPacks/manifest.json").read_text(encoding="utf-8"))
+          assert m["totalFoodRecords"] >= 12000, m
+          assert m["exercises"]["records"] == 887, m
+          assert not m["brandedProductsIncluded"], m
+          assert list(pathlib.Path("build/DataPacks/Foods").glob("USDA_*.json"))
+          print("PASS", m["totalFoodRecords"], "food rows;", m["totalFoodShards"], "shards; 887 exercises")
+          PY
+      - name: Create one portable data-pack archive
+        run: |
+          cd build
+          zip -qr NUTRILAB-LIFE-OFFLINE-DATABASES.zip DataPacks
+          sha256sum NUTRILAB-LIFE-OFFLINE-DATABASES.zip > NUTRILAB-LIFE-OFFLINE-DATABASES.sha256
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NUTRILAB-LIFE-OFFLINE-DATABASES
+          path: |
+            build/NUTRILAB-LIFE-OFFLINE-DATABASES.zip
+            build/NUTRILAB-LIFE-OFFLINE-DATABASES.sha256
+            build/DataPacks/manifest.json
+          if-no-files-found: error
+          retention-days: 30
