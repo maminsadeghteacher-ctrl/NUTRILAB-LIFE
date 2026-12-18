@@ -10,6 +10,8 @@ on:
       - "Tools/build_food_index.py"
       - "DataPacks/Exercises/free-exercise-db.fa.json"
       - "Tools/food-fa-aliases.json"
+      - "Tools/food_search_normalizer.py"
+      - "Tools/test_food_dictionary.py"
 
 permissions:
   contents: read
@@ -29,6 +31,8 @@ jobs:
           python-version: "3.12"
       - name: Install streaming JSON parser
         run: python -m pip install --disable-pip-version-check ijson
+      - name: Validate Persian dictionary and search normalization
+        run: python -m unittest discover -s Tools -p 'test_*.py' -v
       - name: Build non-branded offline data packs
         shell: bash
         run: |
