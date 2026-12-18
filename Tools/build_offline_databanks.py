@@ -218,8 +218,13 @@ BRAND_MARKERS = [
 def has_branded_marker(description):
  d=str(description or "")
  low=d.lower()
- if any(x in low for x in BRAND_MARKERS): return True
- # Legacy branded foods sometimes encode the manufacturer as upper-case text.
+ if re.search(r"\b(single brand|store brand|new england brand)\b",low): return True
+ # Brand tokens are excluded only when the original source capitalizes them as a proper name.
+ for marker in BRAND_MARKERS:
+  for match in re.finditer(re.escape(marker),low):
+   original=d[match.start():match.end()]
+   if any(ch.isupper() for ch in original): return True
+ # Older records may encode the manufacturer as a separate uppercase segment.
  for segment in d.split(",")[1:]:
   tokens=re.findall(r"[A-Za-z&']+",segment)
   upper=[t for t in tokens if len(t)>1 and t.isupper()]
@@ -246,7 +251,7 @@ def localize(name,aliases):
   if k in T:
    if T[k]: out.append(T[k])
   elif re.fullmatch(r"\\d+(?:\\.\\d+)?",k): out.append(k.translate(str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹")))
-  elif re.fullmatch(r"[a-z]+",k): out.append(translit(k));unknown.append(k)
+  elif re.fullmatch(r"[a-z]+",k): unknown.append(w)
   else: out.append(w)
  fa=" ".join(out).replace(" ,",",").replace(" /","/").strip()
  if not fa: fa="ماده غذایی"
