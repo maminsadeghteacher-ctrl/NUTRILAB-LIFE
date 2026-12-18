@@ -1,8 +1,8 @@
 {
   "format": "nutrilab.nutrient-reference-database",
   "schemaVersion": "1.0.0",
-  "datasetVersion": "0.1.3-alpha",
-  "generatedAt": "2026-12-18T18:16:20.117Z",
+  "datasetVersion": "0.1.4-alpha",
+  "generatedAt": "2026-12-18T18:35:00.000Z",
   "referenceSystems": [
     {
       "sourceId": "refsys-dge-oege-2025-v3",
@@ -65,6 +65,36 @@
       "contentStatus": "metadata-only",
       "methodology": "Health Canada publishes source-native EAR, RDA/AI and UL tables for defined age, sex and life-stage groups. Preserve each native type, unit, chemical form, population scope and table footnotes. The page notes that values apply to apparently healthy people consuming a typical mixed North American diet. Source report edition is nutrient-specific.",
       "notes": "The Open Government Portal entry for Dietary Reference Intakes lists Health Canada as publisher and Open Government Licence - Canada as the licence. That licence permits reuse with attribution but excludes third-party rights. The tables cite National Academies DRI reports; exact report/table-level third-party rights have not yet been reconciled. This system is therefore a candidate only: keep metadata-only and do not ingest or redistribute numeric rows until the exact value's source report and rights scope are confirmed."
+    },
+    {
+      "sourceId": "refsys-nnr2023-candidate",
+      "scheme": "OTHER",
+      "organization": "Nordic Council of Ministers / NNR2023 Committee",
+      "title": "Nordic Nutrition Recommendations 2023",
+      "sourceVersion": "Nord 2023:003; publication 2023-06-20; tables 8, 12–15, 17–20 and Appendix 4 updated 2025-02-28; references updated 2025-03-07",
+      "publicationDate": "2023-06-20",
+      "erratumDate": null,
+      "accessedAt": "2026-12-18",
+      "url": "https://pub.norden.org/nord2023-003/about-this-publication.html",
+      "licenseStatus": "unknown",
+      "contentStatus": "metadata-only",
+      "methodology": "NNR2023 source-native reference types include AR, provisional AR, AI, RI and UL; macronutrient recommendations may be ranges and separate thresholds. The Committee states it has sole responsibility for final DRVs. Preserve the exact nutrient chapter, age/sex/life-stage group, unit, chemical form, table and update revision. Do not equate Nordic AR to EFSA AR or US EAR without a separately validated method.",
+      "notes": "The publication information page identifies © Nordic Council of Ministers 2023 and update history through 2025, but does not state an explicit CC reuse licence for this specific publication. Nordic Council general policy says publications are Open Access but that copyright remains with the Council and CC BY is recommended rather than universally assigned. Open Access/download availability is not treated as redistribution permission. Metadata only until publication-specific licensing and third-party table rights are confirmed."
+    },
+    {
+      "sourceId": "refsys-nhmrc-anz-nrv-candidate",
+      "scheme": "OTHER",
+      "organization": "National Health and Medical Research Council / Australian Government Department of Health and Ageing / New Zealand Ministry of Health",
+      "title": "Nutrient Reference Values for Australia and New Zealand Including Recommended Dietary Intakes",
+      "sourceVersion": "2006; Version 1.2 updated September 2017 (fluoride and sodium amendments)",
+      "publicationDate": "2006",
+      "erratumDate": "2017-09",
+      "accessedAt": "2026-12-18",
+      "url": "https://www.nhmrc.gov.au/sites/default/files/images/nutrient-refererence-dietary-intakes.pdf",
+      "licenseStatus": "review-required",
+      "contentStatus": "metadata-only",
+      "methodology": "The publication defines source-native EAR, RDI, AI and UL and is designed to support assessment in healthy people and groups. Preserve RDI as RDI rather than automatically relabelling it RDA or PRI. Fluoride and sodium were updated in 2017; 2026 consultations for sodium and vitamin B6 are tracked separately and must not be interpreted as final approved values.",
+      "notes": "The publication states CC BY 4.0 for its material except identified third-party content. Its copyright section separately records permission from National Academies Press to include specified sections from DRI publications. This does not yet establish that every cited table/value may be extracted and redistributed in a different software package under CC BY; exact table and third-party rights review is required. Metadata only."
     }
   ],
   "records": [],
@@ -74,7 +104,8 @@
     "This dataset is separate from application Schema 8 and does not change user profiles or diary records.",
     "Numeric values require exact nutrient chapter/opinion, population group, applicable chemical form, unit, methodology, update status and redistribution rights.",
     "EFSA sourcePageReviewDate records the topic page review timestamp and is not a publication date.",
-    "Health Canada DRI tables added as a metadata-only candidate source in dataset 0.1.3-alpha. The Open Government Portal assigns OGL-Canada, but its third-party-rights exception requires exact source-report rights review; records remains intentionally empty."
+    "Health Canada DRI tables added as a metadata-only candidate source in dataset 0.1.3-alpha. The Open Government Portal assigns OGL-Canada, but its third-party-rights exception requires exact source-report rights review; records remains intentionally empty.",
+    "Dataset 0.1.4-alpha adds metadata-only candidate systems NNR2023 and NHMRC Australia/New Zealand NRVs. NNR2023 publication-specific reuse licence is not stated on its publication page; NHMRC has CC BY 4.0 with separately identified National Academies material requiring third-party rights review. Neither candidate contributes numeric rows."
   ],
   "nativeReferenceTypeCatalog": [
     {
