@@ -2,13 +2,6 @@ name: Build offline food and exercise databases
 
 on:
   workflow_dispatch:
-    inputs:
-      include_foundation:
-        description: "Download Foundation Foods again (optional)"
-        required: false
-        default: "false"
-        type: choice
-        options: ["false", "true"]
   push:
     branches: [main]
     paths:
@@ -39,11 +32,7 @@ jobs:
       - name: Build non-branded offline data packs
         shell: bash
         run: |
-          if [ "\${{ github.event.inputs.include_foundation || 'false' }}" = "true" ]; then
-            python Tools/build_offline_databanks.py --out build/DataPacks --include-foundation
-          else
-            python Tools/build_offline_databanks.py --out build/DataPacks
-          fi
+          python Tools/build_offline_databanks.py --out build/DataPacks --include-foundation
       - name: Build Persian food search index
         run: python Tools/build_food_index.py --data-dir build/DataPacks/Foods
       - name: Verify generated data pack
@@ -51,6 +40,9 @@ jobs:
           python - <<'PY'
           import json, pathlib
           m=json.loads(pathlib.Path("build/DataPacks/manifest.json").read_text(encoding="utf-8"))
+          datasets = {x["dataset"]: x for x in m["foods"]}
+          assert {"foundation", "sr_legacy", "fndds"} <= set(datasets), datasets
+          assert datasets["foundation"]["uniqueFdcIds"] >= 400, datasets["foundation"]
           assert m["totalFoodRecords"] >= 12000, m
           assert m["exercises"]["records"] == 887, m
           idx=json.loads(pathlib.Path("build/DataPacks/Foods/food-index.json").read_text(encoding="utf-8"))
