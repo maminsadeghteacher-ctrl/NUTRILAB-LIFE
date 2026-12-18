@@ -1,5 +1,5 @@
 {
-  "description": "واژه‌نامه کنترل‌شده فارسی برای تطبیق دقیق نام‌های رایج مواد غذایی. الگوها فقط وقتی اعمال می‌شوند که عبارت منبع مطابق باشد؛ مترادف حدسی ساخته نمی‌شود.",
+  "description": "واژه‌نامه کنترل‌شده فارسی برای تطبیق دقیق نام‌های رایج مواد غذایی. الگوهای جدید باید با داده منبع آزموده شوند؛ مترادف حدسی یا ادغام مواد متفاوت مجاز نیست.",
   "aliases": [
     {
       "pattern": "(?i)^apple,.*raw",
@@ -997,7 +997,8 @@
       "nameFa": "تخمه کدو",
       "aliases": [
         "دانه کدو"
-      ]    },
+      ]
+    },
     {
       "pattern": "^seeds, poppy",
       "nameFa": "دانه خشخاش",
@@ -1357,7 +1358,7 @@
       "pattern": "^couscous,.*cooked",
       "nameFa": "کوسکوس پخته",
       "aliases": [
-        "کوUSکوس پخته"
+        "کوسکوس پخته"
       ]
     },
     {
@@ -1788,6 +1789,715 @@
       "nameFa": "ژلاتین خشک",
       "aliases": [
         "پودر ژلاتین"
+      ]
+    },
+    {
+      "pattern": "(?i)^apples?,.*raw",
+      "nameFa": "سیب خام",
+      "aliases": [
+        "سیب",
+        "سیب تازه",
+        "سیب با پوست"
+      ]
+    },
+    {
+      "pattern": "(?i)^apples?,.*cooked",
+      "nameFa": "سیب پخته",
+      "aliases": [
+        "سیب پخته‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^bananas?,.*raw",
+      "nameFa": "موز خام",
+      "aliases": [
+        "موز",
+        "موز تازه"
+      ]
+    },
+    {
+      "pattern": "(?i)^bananas?,.*dried",
+      "nameFa": "موز خشک",
+      "aliases": [
+        "موز خشک‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^dates?,.*medjool",
+      "nameFa": "خرمای مجول",
+      "aliases": [
+        "خرما مجول",
+        "خرمای درشت"
+      ]
+    },
+    {
+      "pattern": "(?i)^mulberries?,.*raw",
+      "nameFa": "توت سفید تازه",
+      "aliases": [
+        "توت سفید",
+        "شاه‌توت سفید"
+      ]
+    },
+    {
+      "pattern": "(?i)^quinces?,.*raw",
+      "nameFa": "به تازه",
+      "aliases": [
+        "به",
+        "میوه به"
+      ]
+    },
+    {
+      "pattern": "(?i)^cherries?,.*sour",
+      "nameFa": "آلبالو",
+      "aliases": [
+        "آلبالو تازه",
+        "گیلاس ترش"
+      ]
+    },
+    {
+      "pattern": "(?i)^barberries?",
+      "nameFa": "زرشک",
+      "aliases": [
+        "زرشک خشک",
+        "زرشک ایرانی"
+      ]
+    },
+    {
+      "pattern": "(?i)^goji berries?",
+      "nameFa": "گوجی‌بری",
+      "aliases": [
+        "گوجی بری",
+        "توت گوجی"
+      ]
+    },
+    {
+      "pattern": "(?i)^elderberries?",
+      "nameFa": "الدربری",
+      "aliases": [
+        "آقطی سیاه",
+        "میوه آقطی"
+      ]
+    },
+    {
+      "pattern": "(?i)^tangerines?,.*raw",
+      "nameFa": "نارنگی خام",
+      "aliases": [
+        "نارنگی",
+        "نارنگی تازه"
+      ]
+    },
+    {
+      "pattern": "(?i)^mandarins?,.*raw",
+      "nameFa": "نارنگی خام",
+      "aliases": [
+        "نارنگی",
+        "نارنگی ماندارین"
+      ]
+    },
+    {
+      "pattern": "(?i)^grapefruit,.*raw",
+      "nameFa": "گریپ‌فروت خام",
+      "aliases": [
+        "گریپ فروت",
+        "دارابی"
+      ]
+    },
+    {
+      "pattern": "(?i)^passion fruit",
+      "nameFa": "پشن‌فروت",
+      "aliases": [
+        "پشن فروت",
+        "میوه گل ساعتی"
+      ]
+    },
+    {
+      "pattern": "(?i)^dragon fruit",
+      "nameFa": "دراگون‌فروت",
+      "aliases": [
+        "دراگون فروت",
+        "پیتایا"
+      ]
+    },
+    {
+      "pattern": "(?i)^jackfruit",
+      "nameFa": "جک‌فروت",
+      "aliases": [
+        "جک فروت"
+      ]
+    },
+    {
+      "pattern": "(?i)^prickly pear",
+      "nameFa": "گلابی خاردار",
+      "aliases": [
+        "میوه کاکتوس",
+        "کاکتوس خوراکی"
+      ]
+    },
+    {
+      "pattern": "(?i)^shallots?,.*raw",
+      "nameFa": "موسیر تازه",
+      "aliases": [
+        "موسیر",
+        "پیاز موسیر"
+      ]
+    },
+    {
+      "pattern": "(?i)^purslane",
+      "nameFa": "خرفه",
+      "aliases": [
+        "سبزی خرفه"
+      ]
+    },
+    {
+      "pattern": "(?i)^watercress",
+      "nameFa": "شاهی آبی",
+      "aliases": [
+        "تره شاهی",
+        "آب‌تره"
+      ]
+    },
+    {
+      "pattern": "(?i)^endive",
+      "nameFa": "اندیو",
+      "aliases": [
+        "کاسنی فرنگی",
+        "کاسنی سالادی"
+      ]
+    },
+    {
+      "pattern": "(?i)^kohlrabi",
+      "nameFa": "کلم قمری",
+      "aliases": [
+        "شلغم کلمی"
+      ]
+    },
+    {
+      "pattern": "(?i)^celeriac",
+      "nameFa": "کرفس ریشه‌ای",
+      "aliases": [
+        "ریشه کرفس"
+      ]
+    },
+    {
+      "pattern": "(?i)^taro",
+      "nameFa": "تارو",
+      "aliases": [
+        "ریشه تارو"
+      ]
+    },
+    {
+      "pattern": "(?i)^cassava",
+      "nameFa": "کاساوا",
+      "aliases": [
+        "مانیوک",
+        "یوکا خوراکی"
+      ]
+    },
+    {
+      "pattern": "(?i)^plantains?",
+      "nameFa": "پلانتین",
+      "aliases": [
+        "موز پلانتین",
+        "موز پختنی"
+      ]
+    },
+    {
+      "pattern": "(?i)^bamboo shoots?",
+      "nameFa": "جوانه بامبو",
+      "aliases": [
+        "ساقه بامبو خوراکی"
+      ]
+    },
+    {
+      "pattern": "(?i)^seaweed",
+      "nameFa": "جلبک دریایی",
+      "aliases": [
+        "سبزی دریایی"
+      ]
+    },
+    {
+      "pattern": "(?i)^kelp",
+      "nameFa": "کلپ",
+      "aliases": [
+        "جلبک کلپ"
+      ]
+    },
+    {
+      "pattern": "(?i)^nori",
+      "nameFa": "نوری",
+      "aliases": [
+        "جلبک نوری"
+      ]
+    },
+    {
+      "pattern": "(?i)^mung bean sprouts?",
+      "nameFa": "جوانه ماش",
+      "aliases": [
+        "جوانه لوبیا ماش"
+      ]
+    },
+    {
+      "pattern": "(?i)^lentils?,.*cooked",
+      "nameFa": "عدس پخته",
+      "aliases": [
+        "عدس پخته‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^chickpeas?,.*cooked",
+      "nameFa": "نخود پخته",
+      "aliases": [
+        "نخود آب‌پز",
+        "نخود پخته‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^mung beans?,.*raw",
+      "nameFa": "ماش خشک خام",
+      "aliases": [
+        "ماش",
+        "دانه ماش"
+      ]
+    },
+    {
+      "pattern": "(?i)^mung beans?,.*cooked",
+      "nameFa": "ماش پخته",
+      "aliases": [
+        "ماش پخته‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^rice, wild",
+      "nameFa": "برنج وحشی",
+      "aliases": [
+        "وایلد رایس",
+        "برنج وحشی خشک"
+      ]
+    },
+    {
+      "pattern": "(?i)^wheat berries",
+      "nameFa": "دانه گندم",
+      "aliases": [
+        "گندم کامل دانه‌ای"
+      ]
+    },
+    {
+      "pattern": "(?i)^spelt",
+      "nameFa": "گندم اسپلت",
+      "aliases": [
+        "اسپلت",
+        "گندم املایی"
+      ]
+    },
+    {
+      "pattern": "(?i)^teff",
+      "nameFa": "تف",
+      "aliases": [
+        "دانه تف",
+        "غله تف"
+      ]
+    },
+    {
+      "pattern": "(?i)^cornstarch",
+      "nameFa": "نشاسته ذرت",
+      "aliases": [
+        "آرد ذرت تصفیه‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^tapioca",
+      "nameFa": "تاپیوکا",
+      "aliases": [
+        "نشاسته مانیوک"
+      ]
+    },
+    {
+      "pattern": "(?i)^potato starch",
+      "nameFa": "نشاسته سیب‌زمینی",
+      "aliases": [
+        "نشاسته سیب زمینی"
+      ]
+    },
+    {
+      "pattern": "(?i)^bread, naan",
+      "nameFa": "نان نان",
+      "aliases": [
+        "نان تنوری هندی"
+      ]
+    },
+    {
+      "pattern": "(?i)^bread, lavash",
+      "nameFa": "نان لواش",
+      "aliases": [
+        "لواش"
+      ]
+    },
+    {
+      "pattern": "(?i)^flatbread",
+      "nameFa": "نان تخت",
+      "aliases": [
+        "نان مسطح"
+      ]
+    },
+    {
+      "pattern": "(?i)^bagels?",
+      "nameFa": "نان بیگل",
+      "aliases": [
+        "بیگل"
+      ]
+    },
+    {
+      "pattern": "(?i)^english muffins?",
+      "nameFa": "نان مافین انگلیسی",
+      "aliases": [
+        "مافین انگلیسی"
+      ]
+    },
+    {
+      "pattern": "(?i)^chicken, liver",
+      "nameFa": "جگر مرغ",
+      "aliases": [
+        "جگر مرغ خام"
+      ]
+    },
+    {
+      "pattern": "(?i)^beef, liver",
+      "nameFa": "جگر گاو",
+      "aliases": [
+        "جگر گوساله",
+        "جگر گاوی"
+      ]
+    },
+    {
+      "pattern": "(?i)^ground turkey",
+      "nameFa": "بوقلمون چرخ‌کرده",
+      "aliases": [
+        "گوشت بوقلمون چرخ‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^rabbit",
+      "nameFa": "گوشت خرگوش",
+      "aliases": [
+        "خرگوش خوراکی"
+      ]
+    },
+    {
+      "pattern": "(?i)^venison",
+      "nameFa": "گوشت گوزن",
+      "aliases": [
+        "گوشت شکار گوزن"
+      ]
+    },
+    {
+      "pattern": "(?i)^bison",
+      "nameFa": "گوشت بایسون",
+      "aliases": [
+        "گوشت گاومیش آمریکایی"
+      ]
+    },
+    {
+      "pattern": "(?i)^eel",
+      "nameFa": "مارماهی",
+      "aliases": [
+        "ماهی مارماهی"
+      ]
+    },
+    {
+      "pattern": "(?i)^sea bass",
+      "nameFa": "ماهی سی‌بَس",
+      "aliases": [
+        "ماهی سی بس",
+        "ماهی باراموندی"
+      ]
+    },
+    {
+      "pattern": "(?i)^yogurt, greek",
+      "nameFa": "ماست یونانی",
+      "aliases": [
+        "ماست چکیده یونانی",
+        "یونانی"
+      ]
+    },
+    {
+      "pattern": "(?i)^cottage cheese",
+      "nameFa": "پنیر کاتیج",
+      "aliases": [
+        "پنیر دلمه‌ای",
+        "کاتیج"
+      ]
+    },
+    {
+      "pattern": "(?i)^cream cheese",
+      "nameFa": "پنیر خامه‌ای",
+      "aliases": [
+        "پنیر خامه ای"
+      ]
+    },
+    {
+      "pattern": "(?i)^goat milk",
+      "nameFa": "شیر بز",
+      "aliases": [
+        "شیر کامل بز"
+      ]
+    },
+    {
+      "pattern": "(?i)^sheep milk",
+      "nameFa": "شیر گوسفند",
+      "aliases": [
+        "شیر میش"
+      ]
+    },
+    {
+      "pattern": "(?i)^condensed milk",
+      "nameFa": "شیر تغلیظ‌شده",
+      "aliases": [
+        "شیر غلیظ‌شده"
+      ]
+    },
+    {
+      "pattern": "(?i)^evaporated milk",
+      "nameFa": "شیر تبخیرشده",
+      "aliases": [
+        "شیر تغلیظ‌شده بدون شکر"
+      ]
+    },
+    {
+      "pattern": "(?i)^egg white",
+      "nameFa": "سفیده تخم‌مرغ",
+      "aliases": [
+        "سفیده تخم مرغ",
+        "سفیده تخم‌مرغ خام"
+      ]
+    },
+    {
+      "pattern": "(?i)^egg yolk",
+      "nameFa": "زرده تخم‌مرغ",
+      "aliases": [
+        "زرده تخم مرغ"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, sumac",
+      "nameFa": "سماق",
+      "aliases": [
+        "پودر سماق",
+        "سماق خشک"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, fenugreek",
+      "nameFa": "شنبلیله خشک",
+      "aliases": [
+        "شنبلیله",
+        "برگ شنبلیله خشک"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, tarragon",
+      "nameFa": "ترخون خشک",
+      "aliases": [
+        "ترخون",
+        "برگ ترخون"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, marjoram",
+      "nameFa": "مرزنجوش",
+      "aliases": [
+        "مرزنگوش"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, sage",
+      "nameFa": "مریم‌گلی",
+      "aliases": [
+        "مریم گلی"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, allspice",
+      "nameFa": "فلفل فرنگی",
+      "aliases": [
+        "بهار ادویه",
+        "آل‌اسپایس"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, nutmeg",
+      "nameFa": "جوز هندی",
+      "aliases": [
+        "پودر جوز هندی"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, anise",
+      "nameFa": "بادیان رومی",
+      "aliases": [
+        "انیسون",
+        "دانه انیسون"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, fennel",
+      "nameFa": "رازیانه خشک",
+      "aliases": [
+        "دانه رازیانه",
+        "پودر رازیانه"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, mustard",
+      "nameFa": "دانه خردل",
+      "aliases": [
+        "خردل خشک",
+        "تخم خردل"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, garlic powder",
+      "nameFa": "پودر سیر",
+      "aliases": [
+        "سیر خشک پودری"
+      ]
+    },
+    {
+      "pattern": "(?i)^spices, onion powder",
+      "nameFa": "پودر پیاز",
+      "aliases": [
+        "پیاز خشک پودری"
+      ]
+    },
+    {
+      "pattern": "(?i)^dried lime",
+      "nameFa": "لیمو عمانی خشک",
+      "aliases": [
+        "لیموعمانی",
+        "لیمو خشک ایرانی"
+      ]
+    },
+    {
+      "pattern": "(?i)^tahini",
+      "nameFa": "ارده کنجد",
+      "aliases": [
+        "ارده",
+        "خمیر کنجد"
+      ]
+    },
+    {
+      "pattern": "(?i)^tomato paste",
+      "nameFa": "رب گوجه‌فرنگی",
+      "aliases": [
+        "رب گوجه",
+        "پوره غلیظ گوجه"
+      ]
+    },
+    {
+      "pattern": "(?i)^tomato sauce",
+      "nameFa": "سس گوجه‌فرنگی",
+      "aliases": [
+        "سس گوجه",
+        "پوره گوجه رقیق"
+      ]
+    },
+    {
+      "pattern": "(?i)^vinegar, apple cider",
+      "nameFa": "سرکه سیب",
+      "aliases": [
+        "سرکه سیب طبیعی"
+      ]
+    },
+    {
+      "pattern": "(?i)^vinegar, balsamic",
+      "nameFa": "سرکه بالزامیک",
+      "aliases": [
+        "بالزامیک"
+      ]
+    },
+    {
+      "pattern": "(?i)^mustard, prepared",
+      "nameFa": "سس خردل",
+      "aliases": [
+        "خردل آماده"
+      ]
+    },
+    {
+      "pattern": "(?i)^horseradish",
+      "nameFa": "ترب کوهی",
+      "aliases": [
+        "هورسرادیش"
+      ]
+    },
+    {
+      "pattern": "(?i)^almond butter",
+      "nameFa": "کره بادام درختی",
+      "aliases": [
+        "کره بادام",
+        "خمیر بادام"
+      ]
+    },
+    {
+      "pattern": "(?i)^peanut butter",
+      "nameFa": "کره بادام‌زمینی",
+      "aliases": [
+        "کره بادام زمینی"
+      ]
+    },
+    {
+      "pattern": "(?i)^ghee",
+      "nameFa": "روغن حیوانی",
+      "aliases": [
+        "روغن کرمانشاهی",
+        "روغن زرد"
+      ]
+    },
+    {
+      "pattern": "(?i)^cocoa butter",
+      "nameFa": "کره کاکائو",
+      "aliases": [
+        "چربی دانه کاکائو"
+      ]
+    },
+    {
+      "pattern": "(?i)^date syrup",
+      "nameFa": "شیره خرما",
+      "aliases": [
+        "شیرهٔ خرما"
+      ]
+    },
+    {
+      "pattern": "(?i)^agave",
+      "nameFa": "شیره آگاو",
+      "aliases": [
+        "سیروپ آگاو"
+      ]
+    },
+    {
+      "pattern": "(?i)^rose water",
+      "nameFa": "گلاب",
+      "aliases": [
+        "عرق گل محمدی"
+      ]
+    },
+    {
+      "pattern": "(?i)^pomegranate juice",
+      "nameFa": "آب انار",
+      "aliases": [
+        "آب انار طبیعی"
+      ]
+    },
+    {
+      "pattern": "(?i)^lemon juice",
+      "nameFa": "آب لیمو",
+      "aliases": [
+        "آب لیموترش"
+      ]
+    },
+    {
+      "pattern": "(?i)^lime juice",
+      "nameFa": "آب لیمو سبز",
+      "aliases": [
+        "آب لایم"
       ]
     }
   ]
