@@ -29,6 +29,7 @@
   "referenceSystem":{"type":"object","additionalProperties":false,"required":["sourceId","scheme","organization","title","sourceVersion","url","licenseStatus","contentStatus"],"properties":{
    "sourceId":{"type":"string","minLength":1},"scheme":{"enum":["DGE_OEGE","EFSA","US_DRI","OTHER"]},
    "organization":{"type":"string","minLength":1},"title":{"type":"string","minLength":1},"sourceVersion":{"type":"string","minLength":1},
+   "sourcePageReviewDate":{"type":["string","null"],"format":"date"},
    "publicationDate":{"type":["string","null"],"pattern":"^\\d{4}(-\\d{2}(-\\d{2})?)?$"},
    "erratumDate":{"type":["string","null"],"pattern":"^\\d{4}(-\\d{2}(-\\d{2})?)?$"},
    "accessedAt":{"type":"string","format":"date"},"url":{"type":"string","format":"uri"},
