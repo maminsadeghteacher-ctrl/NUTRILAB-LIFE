@@ -25,40 +25,18 @@ T.update({
 "human":"انسان","nfs":"نامشخص","ns":"نامشخص","separable":"قابل جداسازی","trimmed":"پاک‌شده","only":"فقط","eaten":"خورده‌شده","skin":"پوست","bone":"استخوان","drained":"آبکش‌شده","solids":"جامدات","sauce":"سس","sodium":"سدیم","plain":"ساده","unsalted":"بدون نمک","added":"افزوده","free":"بدون","flavored":"طعم‌دار","flavor":"طعم","including":"شامل","includes":"شامل","other":"سایر","restaurant":"رستورانی","commercially":"تجاری","commercial":"تجاری","homemade":"خانگی","recipe":"دستور تهیه","mix":"مخلوط","ready":"آماده","instant":"فوری","powder":"پودر","powdered":"پودری","toddler":"کودک نوپا","infant":"نوزاد","formula":"شیر خشک","choice":"انتخابی","select":"منتخب","grades":"درجه‌ها","loin":"راسته","sirloin":"راسته","round":"ران","rib":"دنده","shoulder":"شانه","chuck":"سردست","brisket":"سینه گوشت گاو","clod":"ماهیچه شانه","blade":"کتف","leg":"ران","thigh":"ران","drumstick":"ساق مرغ","wing":"بال مرغ","breast":"سینه","ground":"چرخ‌کرده","steak":"استیک","roast":"کباب","chop":"تکه گوشت","veal":"گوساله","deer":"گوزن","horse":"اسب","game":"شکار","cereal":"غلات صبحانه","cereals":"غلات","oat":"جو دوسر","oats":"جو دوسر","bran":"سبوس","pasta":"پاستا","noodle":"رشته","noodles":"نودل","wheat":"گندم","corn":"ذرت","barley":"جو","rye":"چاودار","beans":"لوبیا","kidney":"قرمز","black":"سیاه","turtle":"لاک‌پشتی","mature":"رسیده","seeds":"دانه‌ها","peas":"نخودفرنگی","lentils":"عدس","chickpeas":"نخود","soy":"سویا","fruit":"میوه","salad":"سالاد","vegetables":"سبزیجات","vegetable":"سبزی","mixed":"مخلوط","leafy":"برگی","babyfood":"غذای کودک","snacks":"تنقلات","snack":"میان‌وعده","candies":"آبنبات","candy":"آبنبات","cake":"کیک","pie":"پای","pudding":"پودینگ","cracker":"بیسکویت شور","crackers":"کراکر","rolls":"رول","bread":"نان","cookie":"کلوچه","cookies":"بیسکویت شیرین","waffle":"وافل","pancakes":"پنکیک","soup":"سوپ","sandwich":"ساندویچ","pizza":"پیتزا","tortilla":"تورتیلا","chip":"چیپس","chips":"چیپس","biscuit":"بیسکویت","dressing":"سس سالاد","syrup":"شربت","carbonated":"گازدار","caffeine":"کافئین","cocoa":"کاکائو","herbal":"گیاهی","cola":"کولا","cod":"ماهی کاد","trout":"قزل‌آلا","mackerel":"ماهی خال‌مخالی","herring":"شاه‌ماهی","sardine":"ساردین","shrimp":"میگو","crab":"خرچنگ","oyster":"صدف خوراکی","mollusks":"نرم‌تنان","shellfish":"صدف دریایی","pork":"گوشت خوک","beef":"گوشت گاو","lamb":"گوشت بره","turkey":"بوقلمون","chicken":"مرغ","duck":"اردک","goose":"غاز","egg":"تخم‌مرغ","cheese":"پنیر","cream":"خامه","yogurt":"ماست","butter":"کره","oils":"روغن‌ها","olive":"زیتون","soybean":"سویا","canola":"کانولا","sunflower":"آفتابگردان","sesame":"کنجد","spices":"ادویه‌ها","onion":"پیاز","garlic":"سیر","fortified":"غنی‌شده","enriched":"غنی‌شده","unbleached":"سفیدنشده","bleached":"سفیدشده","grain":"غله","grilled":"گریل‌شده","braised":"آرام‌پز","stewed":"خورشتی","steamed":"بخارپز","microwaved":"مایکروویو‌شده","baked":"فرپز","broiled":"کبابی","poached":"پخته در آب","boiled":"آب‌پز","scrambled":"هم‌زده","omelet":"املت","omelette":"املت","roasted":"بریانی","flesh":"گوشت","sliced":"ورقه‌ای","diced":"نگینی","shredded":"رشته‌شده","chopped":"خردشده","minced":"ریزخردشده","mashed":"پوره‌شده","stuffed":"شکم‌پر","breaded":"سوخاری","battered":"خمیری","crispy":"ترد","crunchy":"کرانچی","sweet":"شیرین","sour":"ترش","spicy":"تند","hot":"تند","mild":"ملایم","smoked":"دودی","pickled":"ترشی","fermented":"تخمیری","cured":"عمل‌آوری‌شده","dried":"خشک","fresh":"تازه","frozen":"منجمد","canned":"کنسروی","refrigerated":"یخچالی","unsweetened":"بدون شکر افزوده","sweetened":"شیرین‌شده","low":"کم","reduced":"کاهش‌یافته","regular":"معمولی","nonfat":"بدون چربی","skim":"بدون چربی","whole":"کامل","white":"سفید","brown":"قهوه‌ای","dark":"تیره","green":"سبز","yellow":"زرد","red":"قرمز","purple":"بنفش","orange":"نارنجی","pink":"صورتی","blue":"آبی","raw":"خام","cooked":"پخته","unprepared":"آماده‌نشده","purchased":"خریداری‌شده","made":"تهیه‌شده","without":"بدون","with":"با","and":"و","or":"یا","from":"از","to":"تا","in":"در","on":"روی","of":"","the":"","a":"","an":"","not":"نشده","no":"بدون","all":"همه","type":"نوع","style":"سبک","form":"شکل","part":"قسمت","parts":"قسمت‌ها","cut":"برش","cuts":"برش‌ها","center":"مرکزی","inside":"داخلی","outside":"خارجی","top":"بالایی","bottom":"پایینی","upper":"بالایی","lower":"پایینی","short":"کوتاه","long":"بلند","thin":"نازک","thick":"ضخیم","small":"کوچک","medium":"متوسط","large":"بزرگ","extra":"اضافی","heavy":"غلیظ","light":"سبک","calorie":"کالری","calories":"کالری","energy":"انرژی","protein":"پروتئین","sugar":"قند","salt":"نمک","fat":"چربی","fats":"چربی‌ها","fiber":"فیبر","vitamin":"ویتامین","mineral":"ماده معدنی","lowfat":"کم‌چرب","skimmed":"بدون چربی","simmered":"آرام‌پز","boiling":"جوشانده"
 });
 BRAND_MARKERS = [
-"burger king","mcdonald","wendy","taco bell","subway","kfc","kentucky fried chicken","domino's","dominos","pizza hut","starbucks","dunkin","chick-fil-a","panera","arby's","sonic drive","dairy queen","ihop","denny's","applebee","chili's","olive garden","outback steakhouse","red lobster",
-"general mills","kellogg","quaker","fritos","cheetos","doritos","lay's","lays","pringles","kraft","nabisco","oreo","hershey","reese","nestle","gerber","similac","abbott nutrition","enfamil","mead johnson","pillsbury","campbell","heinz","del monte","dole","ocean spray","gatorade","powerade","coca-cola","pepsi","tropicana","v8","minute maid","vitasoy","nature valley","nutri-grain","special k","kind bars","frito-lay"
-];
+"m&m mars","m&m","mars snackfood","mars inc","milky way","3 musketeers","twix","snickers","starburst","skittles","kudos","bolthouse farms","post cereals","post foods","honey bunches","great grains","budweiser","mr. goodbar","york bites","heath bites","farley candy","earths best","crystal geyser","lipton brisk","de boles","hot pockets","pbm products","smart beat","smart balance","ralston","malt-o-meal","cream of rice","cream of wheat","moms best","mezzetta","napa valley bistro","texas pete","tuong ot","dannon","oikos","chosen roaster","uncle bens","jimmy dean","farm rich","johnsonville","tyson","perdue","oscar mayer","hillshire","sara lee","pepperidge farm","thomas english","george weston","blue diamond","almond breeze","chobani","yoplait","fage","activia","smucker","welch","star-kist","starkist","bumble bee","chicken of the sea","land o lakes","kerrygold","tillamook","sargento","jif","skippy","planters","blue bonnet","country crock","tostitos","ritz","triscuit","keebler","hostess","little debbie","entennmann","kashi","fiber one","cheerios","frosted flakes","lucky charms","cocoa puffs","poptarts","pop tarts","mccormick","old el paso","mission foods","goya","bushs","progresso","swanson","stouffer","lean cuisine","totino","red baron","digiorno","tombstone","california pizza kitchen","white castle","whataburger","jack in the box","chipotle","tgi friday"
+]
 def has_branded_marker(description):
- d=str(description or "").lower()
- if any(x in d for x in BRAND_MARKERS): return True
+ d=str(description or "")
+ low=d.lower()
+ if any(x in low for x in BRAND_MARKERS): return True
+ # Legacy branded foods sometimes encode the manufacturer as upper-case text.
+ for segment in d.split(",")[1:]:
+  tokens=re.findall(r"[A-Za-z&']+",segment)
+  upper=[t for t in tokens if len(t)>1 and t.isupper()]
+  if len(tokens)>=2 and len(upper)>=2: return True
  return False
-CHAR={"a":"ا","b":"ب","c":"ک","d":"د","e":"ی","f":"ف","g":"گ","h":"ه","i":"ی","j":"ج","k":"ک","l":"ل","m":"م","n":"ن","o":"و","p":"پ","q":"ک","r":"ر","s":"س","t":"ت","u":"و","v":"و","w":"و","x":"کس","y":"ی","z":"ز"}
-def translit(s):
- return "".join(CHAR.get(c,c if c in " -/" else "") for c in s.lower())
-def load_aliases(path):
- out=[]
- if path.exists():
-  for x in json.loads(path.read_text(encoding="utf-8-sig")).get("aliases",[]):
-   try: out.append((re.compile(x["pattern"],re.I),x["nameFa"],x.get("aliases",[])))
-   except Exception: pass
- return out
-def localize(name,aliases):
- for p,fa,alts in aliases:
-  if p.search(name): return fa,list(dict.fromkeys([fa,*alts])),"curated-regex"
- parts=re.split(r"([,/()\-])|\s+",str(name).strip())
- out=[];unknown=[]
- for w in parts:
-  if not w: continue
-  k=w.lower().strip()
-  if k in T:
-   if T[k]: out.append(T[k])
-  elif re.fullmatch(r"\d+(?:\.\d+)?",k): out.append(k.translate(str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹")))
-  elif re.fullmatch(r"[a-z]+",k): out.append(translit(k));unknown.append(k)
-  else: out.append(w)
- fa=" ".join(out).replace(" ,",",").replace(" /","/").strip()
- if not fa: fa="ماده غذایی"
- if unknown: fa=(fa+" ("+" ".join(dict.fromkeys(unknown))+")").strip()
- return fa,[fa] if fa else [],"token-translated" if not unknown else "partial-token-translation"
 def download(url,dest):
  req=urllib.request.Request(url,headers={"User-Agent":"NUTRILAB-LIFE data-pack builder/1.0"})
  with urllib.request.urlopen(req,timeout=240) as r,dest.open("wb") as w: shutil.copyfileobj(r,w)
@@ -90,7 +68,7 @@ def process(key,zip_path,out,aliases):
     row["nutrilabNameFa"]=fa;row["nutrilabNameFaQuality"]=quality
     row["nutrilabLocalNames"]=alts;row["nutrilabAliases"]=alts;row["nutrilabAliasMethod"]=quality
     rows.append(row);n+=1;qualities[quality]=qualities.get(quality,0)+1
-    if len(rows)>=300:flush()
+    if len(rows)>=100:flush()
   flush()
  if not n:raise RuntimeError("No food records were parsed from "+key)
  return {"dataset":key,"root":root,"sourceArchive":zip_path.name,"records":n,"uniqueFdcIds":len(ids),"shards":shard,"persianNameQuality":qualities,"license":"CC0 1.0","sourceUrl":url}
