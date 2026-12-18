@@ -56,3 +56,9 @@ The **AI Daily Import Studio (stage 16.9)** has completed sub-stages 16.9-A/B/C 
 - User profiles and personal records stay local and must never be committed to this public repository.
 - Branded packaged-food products are excluded; scientific data must preserve source IDs, licensing and missing-value semantics.
 - The in-app page **اصول ثابت محصول** and [docs/PRODUCT_PRINCIPLES_FA.md](docs/PRODUCT_PRINCIPLES_FA.md) are the permanent policy references.
+
+
+## Nutrient reference governance — 2026-12-18
+The nutrient reference registry is now dataset **0.1.3-alpha**. Health Canada's Dietary Reference Intakes tables are registered as a candidate source because the Open Government Portal lists the resource under the Open Government Licence – Canada. The licence permits reuse with attribution but excludes third-party rights; the tables cite National Academies reports, so this source remains `review-required / metadata-only` pending exact report/table rights review. No numeric reference rows have been admitted; an empty `records` array does not mean zero requirements.
+
+A dedicated validator and automated tests now enforce schema validity, source/version matching, native reference-type separation, population scope, and explicit redistribution evidence before any numeric row can enter a release dataset. This is a data-governance change in the public repository, not a new portable application build. The full portable HTML remains separate and is not committed here. See [Stage 16.10-B0](docs/STAGES/16.10_B_REFERENCE_DATABASE_FA.md) and [the source-rights audit](docs/NUTRIENT_REFERENCE_SOURCE_AUDIT_FA.md).
