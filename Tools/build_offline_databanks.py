@@ -37,6 +37,31 @@ def has_branded_marker(description):
   upper=[t for t in tokens if len(t)>1 and t.isupper()]
   if len(tokens)>=2 and len(upper)>=2: return True
  return False
+def load_aliases(path):
+ out=[]
+ if path.exists():
+  for x in json.loads(path.read_text(encoding="utf-8-sig")).get("aliases",[]):
+   try: out.append((re.compile(x["pattern"],re.I),x["nameFa"],x.get("aliases",[])))
+   except Exception: pass
+ return out
+def localize(name,aliases):
+ for p,fa,alts in aliases:
+  if p.search(name): return fa,list(dict.fromkeys([fa,*alts])),"curated-regex"
+ parts=re.split(r"([,/()\\-])|\\s+",str(name).strip())
+ out=[];unknown=[]
+ for w in parts:
+  if not w: continue
+  k=w.lower().strip()
+  if k in T:
+   if T[k]: out.append(T[k])
+  elif re.fullmatch(r"\\d+(?:\\.\\d+)?",k): out.append(k.translate(str.maketrans("0123456789","۰۱۲۳۴۵۶۷۸۹")))
+  elif re.fullmatch(r"[a-z]+",k): out.append(translit(k));unknown.append(k)
+  else: out.append(w)
+ fa=" ".join(out).replace(" ,",",").replace(" /","/").strip()
+ if not fa: fa="ماده غذایی"
+ if unknown: fa=(fa+" ("+" ".join(dict.fromkeys(unknown))+")").strip()
+ return fa,[fa] if fa else [],"token-translated" if not unknown else "partial-token-translation"
+
 def download(url,dest):
  req=urllib.request.Request(url,headers={"User-Agent":"NUTRILAB-LIFE data-pack builder/1.0"})
  with urllib.request.urlopen(req,timeout=240) as r,dest.open("wb") as w: shutil.copyfileobj(r,w)
