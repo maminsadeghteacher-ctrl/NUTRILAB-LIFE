@@ -1,0 +1,62 @@
+{
+  "format": "nutrilab.nutrient-reference-database",
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.1.1-alpha",
+  "generatedAt": "2026-12-18T16:31:00Z",
+  "referenceSystems": [
+    {
+      "sourceId": "refsys-dge-oege-2025-v3",
+      "scheme": "DGE_OEGE",
+      "organization": "Deutsche Gesellschaft für Ernährung (DGE) / Österreichische Gesellschaft für Ernährung (ÖGE)",
+      "title": "Referenzwerte für die Nährstoffzufuhr — 3. Auflage, 1. Ausgabe",
+      "sourceVersion": "3rd edition / 2025; Erratum status May 2026",
+      "publicationDate": "2025-09",
+      "erratumDate": "2026-05",
+      "accessedAt": "2026-12-18",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/",
+      "licenseStatus": "review-required",
+      "contentStatus": "metadata-only",
+      "methodology": "Preserve source-native categories: empfohlene Zufuhr, Schätzwert, Richtwert and any separately defined UL; do not map automatically to EAR/RDA/AI.",
+      "notes": "Metadata only. DGE reference-value tool offers filtered PDF/Excel downloads, but this does not establish a redistribution license for the tables."
+    },
+    {
+      "sourceId": "refsys-efsa-drv-2024",
+      "scheme": "EFSA",
+      "organization": "European Food Safety Authority (EFSA)",
+      "title": "Dietary Reference Values (DRV) and DRV Finder",
+      "sourceVersion": "EFSA DRV topic page last reviewed 2024-08-05; live DRV Finder; individual numeric values require their own scientific opinion/version",
+      "publicationDate": null,
+      "sourcePageReviewDate": "2024-08-05",
+      "erratumDate": null,
+      "accessedAt": "2026-12-18",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values",
+      "licenseStatus": "review-required",
+      "contentStatus": "metadata-only",
+      "methodology": "EFSA source-native types include AR, PRI, AI, RI and UL. AR must remain distinct from US EAR.",
+      "notes": "Metadata only. EFSA legal notice says reproduction/distribution/reuse may be subject to intellectual-property rights and prior permission from rights holders may be required."
+    },
+    {
+      "sourceId": "refsys-us-dri-nam",
+      "scheme": "US_DRI",
+      "organization": "National Academies of Sciences, Engineering, and Medicine / National Academies Press",
+      "title": "Dietary Reference Intakes (DRI) framework",
+      "sourceVersion": "Source-specific report edition required per nutrient",
+      "publicationDate": null,
+      "erratumDate": null,
+      "accessedAt": "2026-12-18",
+      "url": "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations/",
+      "licenseStatus": "review-required",
+      "contentStatus": "metadata-only",
+      "methodology": "Preserve EAR, RDA, AI and UL and the exact population/life-stage group. DRI values are average intakes over time and are designed for healthy populations.",
+      "notes": "Metadata only. NIH ODS links to DRI reports/calculator; National Academies publications retain copyright notices, so numeric tables are not redistributed without suitable permission."
+    }
+  ],
+  "records": [],
+  "notes": [
+    "No numeric reference values are bundled. Empty records means no value has been approved for application use; it does not mean zero need or zero intake.",
+    "Reference types are source-native. EFSA AR is not silently converted to US EAR; DGE categories are not silently equated with RDA/AI/RI.",
+    "This dataset is separate from application Schema 8 and does not change user profiles or diary records.",
+    "Numeric values require exact nutrient chapter/opinion, population group, applicable chemical form, unit, methodology, update status and redistribution rights.",
+    "EFSA sourcePageReviewDate records the topic page review timestamp and is not a publication date."
+  ]
+}
