@@ -14,7 +14,7 @@
 | 16.7 | Life Analytics & Health Calendar | `docs/STAGE-16.7-HEALTH-CALENDAR-ANALYTICS.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
 | 16.8 | Design System, Muscle Map & UX | `docs/STAGE-16.8-MUSCLE-MAP.md` و `docs/STAGE-15.2-ACCESSIBILITY.md` در بسته Portable | نیمه‌کامل؛ ممیزی سراسری لازم |
 | 16.9 | AI Daily Import Studio | `docs/STAGES/16.9_A_CONTRACT_ADAPTER_FA.md`، `docs/STAGES/16.9_B_PROMPT_FILE_PARSER_VALIDATOR_FA.md` و `docs/STAGES/16.9_C_PREVIEW_INSPECTOR_CONFLICT_RESOLVER_FA.md` به‌همراه پرامپت اصلی | A/B/C در 0.14.27 تکمیل/آزمون‌شده؛ D/E و پذیرش دسکتاپ باز، Commit غیرفعال |
-| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | A و تحلیل داشبورد/روند تا 0.14.24؛ ممیزی B0 و منبع نامزد Health Canada در بانک 0.1.3-alpha؛ هنوز صفر مقدار عددی تأییدشده؛ تحلیل علمی type-aware باز |
+| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | A و داشبورد/روند روی موتور موجود؛ B0 ممیزی مجوز؛ B-alpha بانک 0.1.5-alpha با 27 NRV برچسب‌گذاری؛ شش منبع کفایت قبلی همچنان بدون مقدار عددی؛ ادغام HTML/تحلیل کفایت باز |
 | 17.0 | Comprehensive QA & Release 1.0 | `docs/ROADMAP_FA.md` و `docs/DEVICE-ACCEPTANCE-CHECKLIST_FA.md` | آغاز نشده؛ Windows PC/Edge/Chrome/USB باز |
 
 ## اسناد اصلی پرامپت
@@ -33,3 +33,7 @@
 
 ### ثبت زیرفاز 16.10-B0 — «مرجع‌بان تغذیه»
 منابع نامزد Health Canada DRI، Nordic Nutrition Recommendations 2023 و NHMRC Australia/New Zealand NRVs به فهرست منابع اضافه شدند؛ حقوق بازتوزیع هرکدام محدودیت‌های جدا دارد. بانک 0.1.4-alpha شش سیستم دارد و تا تکمیل بررسی منبع/جدول هیچ عددی منتشر نمی‌شود. ابزار اعتبارسنجی بانک و آزمون‌های CI نیز اضافه شده‌اند؛ run شماره 50359547293 با 12 آزمون موفق و نتیجه PASS برای 6 سیستم مرجع و صفر رکورد عددی تأییدشده پایان یافت. این ثبت مستندات/بانک است، نه نسخه اجرایی Portable.
+
+
+### ثبت زیرفاز 16.10-B-alpha — «مرجع برچسب‌گذاری اروپا»
+بانک مرجع 0.1.5-alpha و Schema مستقل 1.1.0 ثبت شد. 27 NRV از Annex XIII Part A با نوع مستقل EU_FIC/NRV_LABELING و نقش labeling_only اضافه شدند. شش سامانه DGE/EFSA/US DRI/Health Canada/NNR2023/NHMRC حفظ و metadata-only ماندند. نمونه مفسر type-aware و تست‌های محلی 22 Node + 6 Python اضافه شدند. این بسته نسخه Portable جدید نیست و ادغام در HTML و پذیرش Windows باز است.

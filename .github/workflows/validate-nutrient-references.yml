@@ -1,0 +1,35 @@
+name: Validate nutrient reference registry and interpreter
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "DataPacks/Nutrients/**"
+      - "docs/NUTRIENT_REFERENCE_DATA_SCHEMA.json"
+      - "DataContracts/nutrient-reference-interpreter.js"
+      - "Tools/validate_nutrient_reference_db.py"
+      - "Tests/test_nutrient_reference_database.py"
+      - "Tests/test_nutrient_reference_interpreter.cjs"
+      - ".github/workflows/validate-nutrient-references.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install JSON Schema validation
+        run: python -m pip install --disable-pip-version-check jsonschema==4.26.0
+      - name: Validate nutrient reference registry
+        run: python Tools/validate_nutrient_reference_db.py
+      - name: Test type-aware interpreter
+        run: node Tests/test_nutrient_reference_interpreter.cjs
+      - name: Test registry invariants
+        run: python -m unittest discover -s Tests -p 'test_nutrient_reference_database.py' -v
