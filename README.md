@@ -38,6 +38,11 @@ The staged Persian roadmap, deliverables, acceptance criteria, repository layout
 
 The prompt register is maintained in [`docs/PROMPT_REGISTER_FA.md`](docs/PROMPT_REGISTER_FA.md). Stage 16.9 (AI Daily Import Studio) and stage 16.10 (Nutrient Intelligence & Body Needs Monitor) each have a full specification under `docs/specs/` and an implementation plan under `docs/STAGES/`.
 
+
+
+## Stage 16.10 — Nutrient Intelligence
+The 0.14.21 portable build contains a partial Stage 16.10-A implementation: nutrient-intake overview using the existing aggregation engine, separate food/supplement averages, complete/incomplete/unlogged coverage, and an offline metadata registry for DGE/ÖGE, EFSA and US DRI. The registry intentionally has **0 approved numeric reference values** until source methodology and redistribution rights are checked. Internal Schema 8 is unchanged. See [`docs/NUTRIENT_REFERENCE_SOURCE_AUDIT_FA.md`](docs/NUTRIENT_REFERENCE_SOURCE_AUDIT_FA.md), [`docs/NUTRIENT_MAPPING_AUDIT_FA.md`](docs/NUTRIENT_MAPPING_AUDIT_FA.md), and [`docs/ACCEPTANCE-REPORT-0.14.21.md`](docs/ACCEPTANCE-REPORT-0.14.21.md). The full portable HTML remains a separately delivered artifact, not committed to this public repository.
+
 The **AI Daily Import Studio (stage 16.9)** has a dedicated implementation specification at [`docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md`](docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md), with the original full master prompt preserved at [`docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md`](docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md).
 
 ## Permanent product principles
