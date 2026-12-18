@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse, gzip, hashlib, json, pathlib
 from collections import Counter
+from food_search_normalizer import normalize_search_term, normalize_terms
 
 CATEGORY_MAP = {
  'fruits and fruit juices':'میوه‌ها و آبمیوه‌ها','fruits and fruit products':'میوه‌ها و فرآورده‌های میوه',
@@ -66,16 +67,22 @@ def main():
                 'dataType':data_type,'root':root,'shard':file.name,
                 'aliases':list(dict.fromkeys([name_fa,*aliases]))[:30],
                 'synonyms':list(dict.fromkeys(synonyms))[:12],
+                'nameFaNormalized':normalize_search_term(name_fa),
+                'nameEnNormalized':normalize_search_term(row.get('description') or ''),
+                'aliasesNormalized':normalize_terms([name_fa,*aliases]),
+                'synonymsNormalized':normalize_terms(synonyms),
+                'searchTermsNormalized':normalize_terms([name_fa,row.get('description') or '',*aliases,*synonyms]),
                 'nutrition':{'calories':nval(row,['208','958','957','268']),'protein':nval(row,['203']),
                              'carbs':nval(row,['205','205.2']),'fat':nval(row,['204']),'fiber':nval(row,['291'])},
                 'source':'USDA FoodData Central','license':'CC0 1.0'
             }
             rows.append(item);quality[quality_name]+=1;types[data_type]+=1
     payload={
-        'format':'NUTRILAB-USDA-FOOD-INDEX','formatVersion':2,'language':'fa-IR',
+        'format':'NUTRILAB-USDA-FOOD-INDEX','formatVersion':3,'language':'fa-IR',
         'recordCount':len(rows),'uniqueFdcIds':len(seen),'shards':len(set(x['shard'] for x in rows)),
-        'fieldsPerRecord':'summary only; full nutrient rows remain in named source shard',
-        'source':'USDA FoodData Central SR Legacy and FNDDS, unbranded rows only',
+        'fieldsPerRecord':'summary, provenance and normalized Persian/English search terms; full nutrient rows remain in named source shard',
+        'source':'USDA FoodData Central Foundation Foods, SR Legacy and FNDDS, unbranded rows only',
+        'searchNormalization':'NFKC; Arabic/Persian letter variants, diacritics, tatweel, half-space and digits normalized; no transliteration'
         'license':'CC0 1.0','brandPolicy':'No branded dataType, brandedFoodCategory, or selected named-brand/restaurant records included by builder.',
         'nameQuality':dict(quality),'dataTypes':dict(types),'foods':rows
     }
