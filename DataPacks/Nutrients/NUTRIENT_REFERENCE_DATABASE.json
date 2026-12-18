@@ -1,8 +1,8 @@
 {
   "format": "nutrilab.nutrient-reference-database",
   "schemaVersion": "1.0.0",
-  "datasetVersion": "0.1.2-alpha",
-  "generatedAt": "2026-12-18T16:31:00Z",
+  "datasetVersion": "0.1.3-alpha",
+  "generatedAt": "2026-12-18T18:16:20.117Z",
   "referenceSystems": [
     {
       "sourceId": "refsys-dge-oege-2025-v3",
@@ -49,6 +49,22 @@
       "contentStatus": "metadata-only",
       "methodology": "Preserve EAR, RDA, AI and UL and the exact population/life-stage group. DRI values are average intakes over time and are designed for healthy populations.",
       "notes": "Metadata only. NIH ODS links to DRI reports/calculator; National Academies publications retain copyright notices, so numeric tables are not redistributed without suitable permission."
+    },
+    {
+      "sourceId": "refsys-health-canada-dri-candidate",
+      "scheme": "OTHER",
+      "organization": "Health Canada — Government of Canada",
+      "title": "Dietary Reference Intakes tables — Health Canada",
+      "sourceVersion": "Health Canada DRI tables; page details dated 2025-11-19; underlying DRI report edition must be captured per nutrient",
+      "publicationDate": null,
+      "sourcePageReviewDate": "2025-11-19",
+      "erratumDate": null,
+      "accessedAt": "2026-12-18",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables.html",
+      "licenseStatus": "review-required",
+      "contentStatus": "metadata-only",
+      "methodology": "Health Canada publishes source-native EAR, RDA/AI and UL tables for defined age, sex and life-stage groups. Preserve each native type, unit, chemical form, population scope and table footnotes. The page notes that values apply to apparently healthy people consuming a typical mixed North American diet. Source report edition is nutrient-specific.",
+      "notes": "The Open Government Portal entry for Dietary Reference Intakes lists Health Canada as publisher and Open Government Licence - Canada as the licence. That licence permits reuse with attribution but excludes third-party rights. The tables cite National Academies DRI reports; exact report/table-level third-party rights have not yet been reconciled. This system is therefore a candidate only: keep metadata-only and do not ingest or redistribute numeric rows until the exact value's source report and rights scope are confirmed."
     }
   ],
   "records": [],
@@ -57,7 +73,8 @@
     "Reference types are source-native. EFSA AR is not silently converted to US EAR; DGE categories are not silently equated with RDA/AI/RI.",
     "This dataset is separate from application Schema 8 and does not change user profiles or diary records.",
     "Numeric values require exact nutrient chapter/opinion, population group, applicable chemical form, unit, methodology, update status and redistribution rights.",
-    "EFSA sourcePageReviewDate records the topic page review timestamp and is not a publication date."
+    "EFSA sourcePageReviewDate records the topic page review timestamp and is not a publication date.",
+    "Health Canada DRI tables added as a metadata-only candidate source in dataset 0.1.3-alpha. The Open Government Portal assigns OGL-Canada, but its third-party-rights exception requires exact source-report rights review; records remains intentionally empty."
   ],
   "nativeReferenceTypeCatalog": [
     {
@@ -202,6 +219,54 @@
       "mustNotAlias": [
         "RDA",
         "AI"
+      ]
+    },
+    {
+      "scheme": "OTHER",
+      "type": "EAR",
+      "labelEn": "Estimated Average Requirement (Health Canada DRI tables)",
+      "labelFa": "نیاز متوسط برآوردشده (جدول‌های Health Canada)",
+      "interpretation": "Preserve Health Canada's life-stage/sex scope and the underlying report edition. Do not equate an EAR with EFSA AR or treat it as a universal personal target.",
+      "mustNotAlias": [
+        "AR",
+        "PRI",
+        "RDA"
+      ]
+    },
+    {
+      "scheme": "OTHER",
+      "type": "RDA",
+      "labelEn": "Recommended Dietary Allowance (Health Canada DRI tables)",
+      "labelFa": "مقدار توصیه‌شده غذایی (جدول‌های Health Canada)",
+      "interpretation": "Preserve the exact Health Canada population group and report-specific method. Intake below RDA alone does not establish inadequacy.",
+      "mustNotAlias": [
+        "PRI",
+        "AI",
+        "EAR"
+      ]
+    },
+    {
+      "scheme": "OTHER",
+      "type": "AI",
+      "labelEn": "Adequate Intake (Health Canada DRI tables)",
+      "labelFa": "دریافت کافی برآوردی (جدول‌های Health Canada)",
+      "interpretation": "Preserve AI as the source-native type. Intake below AI alone does not quantify probability of inadequacy.",
+      "mustNotAlias": [
+        "RDA",
+        "PRI",
+        "EAR"
+      ]
+    },
+    {
+      "scheme": "OTHER",
+      "type": "UL",
+      "labelEn": "Tolerable Upper Intake Level (Health Canada DRI tables)",
+      "labelFa": "حد بالای قابل تحمل دریافت (جدول‌های Health Canada)",
+      "interpretation": "An upper safety level, not a target or minimum. Preserve the exact chemical form, source scope and population.",
+      "mustNotAlias": [
+        "RDA",
+        "AI",
+        "EAR"
       ]
     }
   ],
