@@ -1,7 +1,7 @@
 {
   "format": "nutrilab.nutrient-reference-database",
-  "schemaVersion": "1.1.0",
-  "datasetVersion": "0.1.5-alpha",
+  "schemaVersion": "1.2.0",
+  "datasetVersion": "0.1.6-alpha",
   "generatedAt": "2026-12-18T18:35:00Z",
   "referenceSystems": [
     {
@@ -140,7 +140,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "800",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminA",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminD",
@@ -170,7 +180,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "5",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminD",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminE",
@@ -200,7 +220,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "12",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminE",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminK",
@@ -230,7 +260,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "75",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminK",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminC",
@@ -260,7 +300,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "80",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminC",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB1",
@@ -290,7 +340,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "1,1",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB1",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB2",
@@ -320,7 +380,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "1,4",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB2",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB3",
@@ -350,7 +420,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "16",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB3",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB6",
@@ -380,7 +460,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "1,4",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB6",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-folicAcid",
@@ -410,7 +500,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "200",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "folicAcid",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB12",
@@ -440,7 +540,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "2,5",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB12",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-biotin",
@@ -470,7 +580,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "50",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB7",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "reviewed-synonym-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-vitaminB5",
@@ -500,7 +620,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "6",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "vitaminB5",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-potassium",
@@ -530,7 +660,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "2 000",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "potassium",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-chloride",
@@ -558,9 +698,19 @@
       "rightsHolder": "European Union / Publications Office of the European Union",
       "validationStatus": "validated",
       "assessmentRole": "labeling_only",
-      "nutrientMappingStatus": "pending-app-id-validation",
+      "nutrientMappingStatus": "unmapped",
       "sourceNativeValue": "800",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": null,
+        "candidateAppUnit": null,
+        "mappingMethod": "none",
+        "mappingStatus": "no-base-indicator-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-calcium",
@@ -590,7 +740,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "800",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "calcium",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-phosphorus",
@@ -620,7 +780,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "700",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "phosphorus",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-magnesium",
@@ -650,7 +820,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "375",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "magnesium",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-iron",
@@ -680,7 +860,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "14",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "iron",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-zinc",
@@ -710,7 +900,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "10",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "zinc",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-copper",
@@ -740,7 +940,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "1",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "copper",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-manganese",
@@ -770,7 +980,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "2",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "manganese",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-fluoride",
@@ -800,7 +1020,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "3,5",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "fluoride",
+        "candidateAppUnit": "mg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-selenium",
@@ -830,7 +1060,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "55",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "selenium",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-chromium",
@@ -858,9 +1098,19 @@
       "rightsHolder": "European Union / Publications Office of the European Union",
       "validationStatus": "validated",
       "assessmentRole": "labeling_only",
-      "nutrientMappingStatus": "unmapped",
+      "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "40",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "chromium",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-molybdenum",
@@ -890,7 +1140,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "50",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "molybdenum",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     },
     {
       "recordId": "eu-fic-1169-2011-annex-xiii-a-iodine",
@@ -920,7 +1180,17 @@
       "assessmentRole": "labeling_only",
       "nutrientMappingStatus": "pending-app-id-validation",
       "sourceNativeValue": "150",
-      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status."
+      "notes": "Food-labelling-only NRV; no inference to dietary need, adequacy or clinical status.",
+      "applicationMapping": {
+        "baselineAppVersion": "0.14.26",
+        "internalSchema": 8,
+        "targetAppVersion": "0.14.27",
+        "targetAuditStatus": "pending-exact-0.14.27-source",
+        "candidateAppNutrientId": "iodine",
+        "candidateAppUnit": "µg",
+        "mappingMethod": "exact-id-unit",
+        "mappingStatus": "matched-in-0.14.26"
+      }
     }
   ],
   "notes": [
@@ -1403,5 +1673,30 @@
     "metadataOnlySourcesMayContainNumericRecords": false,
     "sourcePageOrFinderAccessIsNotRedistributionPermission": true,
     "notes": "For public distribution, a numeric record must be supported by both exact scientific provenance and evidence that the specific numeric content may be redistributed in this application/package. Review-required is not approval. EUR-Lex legal documents are reusable for commercial or non-commercial purposes unless otherwise specified; EU document-reuse conditions and source attribution apply. Verify document-specific exceptions and third-party rights."
+  },
+  "applicationMappingAudit": {
+    "baselineAppVersion": "0.14.26",
+    "internalSchema": 8,
+    "targetAppVersion": "0.14.27",
+    "targetAuditStatus": "pending-exact-0.14.27-source",
+    "appSourceFile": "index.html",
+    "appBaseIndicatorCount": 73,
+    "referenceRecordCount": 27,
+    "exactIdAndUnitMatches": 25,
+    "reviewedSynonymAndUnitMatches": 1,
+    "noBaseIndicatorMatches": 1,
+    "noBaseIndicatorReferenceIds": [
+      "chloride"
+    ],
+    "reviewedSynonymMappings": [
+      {
+        "referenceNutrientId": "biotin",
+        "appNutrientId": "vitaminB7",
+        "unit": "µg",
+        "rationale": "بیوتین در فهرست برنامه با شناسه vitaminB7 (بیوتین/B7) و همان واحد µg ثبت شده است."
+      }
+    ],
+    "method": "استخراج فهرست NUTRIENT_GROUPS/DEFAULT_NUTRIENTS از index.html دقیق نسخه 0.14.26؛ تطبیق شناسه و واحد، به‌علاوه یک مترادف نام بازبینی‌شده؛ بدون fuzzy matching.",
+    "limitation": "این ممیزی فقط نسخه 0.14.26 را اثبات می‌کند. فایل HTML/ZIP دقیق نسخه 0.14.27 در دسترس نبود؛ بنابراین تأیید برای نسخه هدف 0.14.27 باز است."
   }
 }

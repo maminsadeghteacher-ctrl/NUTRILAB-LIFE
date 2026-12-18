@@ -89,3 +89,7 @@ DGE می‌گوید ارزیابی دریافت باید در بازه مناس�
 - شواهد بازاستفاده: [اعلان حقوق EUR-Lex](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en) و [Decision 2011/833/EU](https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng). شروط انتساب منبع، عدم تحریف معنا، استثناهای سندی و حقوق اشخاص ثالث رعایت می‌شوند.
 - شش سامانه قبلی همچنان metadata-only هستند؛ عددهای DGE/EFSA/US DRI/Health Canada/NNR2023/NHMRC وارد نشده‌اند. مراجع کفایت تأییدشده در آن شش نظام: صفر.
 - 26 شناسه در انتظار تطبیق با HTML و Chromium بدون نگاشت مستقیم باقی است. Schema بانک مرجع 1.1.0؛ Schema داخلی برنامه 8.
+
+
+## ممیزی نگاشت شاخص‌ها — انتشار داده 0.1.6-alpha
+بسته واقعی 0.14.26 باز شد و فهرست NUTRIENT_GROUPS/DEFAULT_NUTRIENTS در index.html بررسی شد: 73 شناسه یکتا. از 27 ماده جدول EU FIC، تعداد 25 مورد تطبیق دقیق شناسه/واحد، یک مورد تطبیق مترادفی biotin→vitaminB7 با واحد µg، و یک مورد فاقد شناسه پایه (chloride) است. Chromium شناسه و واحد مستقیم دارد؛ ادعای قبلی unmapped بودن آن اصلاح می‌شود. این ممیزی فقط baseline 0.14.26 را پوشش می‌دهد؛ ZIP/HTML دقیق 0.14.27 موجود نبود، پس وضعیت آن pending است.

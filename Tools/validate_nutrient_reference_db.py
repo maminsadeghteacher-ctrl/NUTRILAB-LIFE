@@ -72,14 +72,27 @@ def validate(path=None):
     schema=json.loads((ROOT/"docs/NUTRIENT_REFERENCE_DATA_SCHEMA.json").read_text(encoding="utf-8"))
     errs=validate_registry(schema,data)
     assert not errs,"; ".join(errs[:10])
-    assert data.get("schemaVersion")=="1.1.0" and data.get("datasetVersion")=="0.1.5-alpha"
+    assert data.get("schemaVersion")=="1.2.0" and data.get("datasetVersion")=="0.1.6-alpha"
     systems={s["sourceId"]:s for s in data["referenceSystems"]}
     assert len(systems)==7 and "refsys-eu-fic-1169-2011" in systems
     rows=data["records"]; assert len(rows)==27 and all(r["referenceType"]=="NRV_LABELING" for r in rows)
+    audit=data.get("applicationMappingAudit",{})
+    assert audit.get("baselineAppVersion")=="0.14.26" and audit.get("targetAppVersion")=="0.14.27"
+    assert audit.get("targetAuditStatus")=="pending-exact-0.14.27-source"
+    assert (audit.get("appBaseIndicatorCount"),audit.get("exactIdAndUnitMatches"),audit.get("reviewedSynonymAndUnitMatches"),audit.get("noBaseIndicatorMatches"))==(73,25,1,1)
+    mappings=[r.get("applicationMapping",{}) for r in rows]
+    assert sum(m.get("mappingStatus")=="matched-in-0.14.26" for m in mappings)==26
+    assert sum(m.get("mappingStatus")=="no-base-indicator-in-0.14.26" for m in mappings)==1
+    biotin=next(r for r in rows if r["nutrientId"]=="biotin")
+    assert biotin["applicationMapping"]["candidateAppNutrientId"]=="vitaminB7"
+    chloride=next(r for r in rows if r["nutrientId"]=="chloride")
+    assert chloride["applicationMapping"]["candidateAppNutrientId"] is None
+    chromium=next(r for r in rows if r["nutrientId"]=="chromium")
+    assert chromium["applicationMapping"]["candidateAppNutrientId"]=="chromium"
     found={r["nutrientId"]:(r["value"],r["unit"]) for r in rows}; assert found==EXPECTED
     for s in systems.values():
         if s["contentStatus"]=="metadata-only": assert not any(r["referenceSystemId"]==s["sourceId"] for r in rows)
-    return {"systems":len(systems),"records":len(rows),"euLabelNrvs":len(rows),"approvedAdequacyValues":0,"datasetVersion":data["datasetVersion"],"schemaVersion":data["schemaVersion"]}
+    return {"systems":len(systems),"records":len(rows),"euLabelNrvs":len(rows),"approvedAdequacyValues":0,"appBaselineMatches":26,"unmatchedAppIndicators":1,"datasetVersion":data["datasetVersion"],"schemaVersion":data["schemaVersion"]}
 if __name__=="__main__":
     try: print("PASS nutrient reference registry",validate())
     except Exception as exc: print("FAIL nutrient reference registry:",exc,file=sys.stderr); raise SystemExit(1)

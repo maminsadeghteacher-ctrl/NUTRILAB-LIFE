@@ -38,7 +38,8 @@ def augment(master,subset):
     if "rightsPolicy" in master: master["rightsPolicy"]=rights
     note="EU FIC Annex XIII Part A NRVs are food-labelling benchmarks only, not adequacy values or personal targets."
     if note not in master.setdefault("notes",[]): master["notes"].append(note)
-    master["schemaVersion"]="1.1.0"; master["datasetVersion"]="0.1.5-alpha"
+    master["applicationMappingAudit"]=subset["applicationMappingAudit"]
+    master["schemaVersion"]="1.2.0"; master["datasetVersion"]="0.1.6-alpha"
     master["generatedAt"]=datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00","Z")
     return master
 if __name__=="__main__":

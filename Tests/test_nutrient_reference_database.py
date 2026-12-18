@@ -15,7 +15,22 @@ class RegistryReleaseTests(unittest.TestCase):
         self.assertEqual(sum(s["contentStatus"]=="metadata-only" for s in self.data["referenceSystems"]),6)
     def test_no_adequacy_records(self):
         self.assertFalse(any(r["scheme"] in {"DGE_OEGE","EFSA","US_DRI"} for r in self.data["records"]))
-    def test_chromium_not_mapped_to_app(self):
-        r=next(r for r in self.data["records"] if r["nutrientId"]=="chromium")
-        self.assertEqual(r["nutrientMappingStatus"],"unmapped")
+    def test_application_audit_is_limited_to_01426(self):
+        a=self.data["applicationMappingAudit"]
+        self.assertEqual(a["baselineAppVersion"],"0.14.26")
+        self.assertEqual(a["targetAppVersion"],"0.14.27")
+        self.assertEqual(a["targetAuditStatus"],"pending-exact-0.14.27-source")
+    def test_26_indicator_matches_and_chloride_missing(self):
+        mappings=[r["applicationMapping"] for r in self.data["records"]]
+        self.assertEqual(sum(m["mappingStatus"]=="matched-in-0.14.26" for m in mappings),26)
+        self.assertEqual(sum(m["mappingStatus"]=="no-base-indicator-in-0.14.26" for m in mappings),1)
+        chloride=next(r for r in self.data["records"] if r["nutrientId"]=="chloride")
+        self.assertIsNone(chloride["applicationMapping"]["candidateAppNutrientId"])
+    def test_biotin_maps_to_b7_synonym(self):
+        biotin=next(r for r in self.data["records"] if r["nutrientId"]=="biotin")
+        self.assertEqual(biotin["applicationMapping"]["candidateAppNutrientId"],"vitaminB7")
+        self.assertEqual(biotin["applicationMapping"]["mappingMethod"],"reviewed-synonym-unit")
+    def test_chromium_matches_internal_id(self):
+        chromium=next(r for r in self.data["records"] if r["nutrientId"]=="chromium")
+        self.assertEqual(chromium["applicationMapping"]["candidateAppNutrientId"],"chromium")
 if __name__=="__main__": unittest.main(verbosity=2)

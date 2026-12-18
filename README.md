@@ -69,3 +69,10 @@ A dedicated validator and automated tests enforce schema validity, source/versio
 The reference registry is now **0.1.5-alpha**, Persian release name **مرجع برچسب‌گذاری اروپا**. It preserves the six existing metadata-only reference systems and adds EU FIC as the seventh system with 27 Annex XIII Part A adult food-labelling NRVs. These are `NRV_LABELING` values only—not EAR, AR, RDA, PRI, AI, UL, dietary adequacy thresholds or personal targets. The six previous systems still contribute **zero numeric adequacy records**. The independent reference schema is 1.1.0; application Schema 8 is unchanged. This is a data/contract/interpreter development update, **not a new portable application build**; the HTML application remains outside this public repository.
 
 See [the stage report](docs/STAGES/16.10_B_EU_FIC_LABEL_NRV_FA.md), [acceptance report](docs/ACCEPTANCE-REPORT-16.10-B-alpha.md), [source audit](docs/NUTRIENT_REFERENCE_SOURCE_AUDIT_FA.md), and [nutrient registry readme](DataPacks/Nutrients/README_FA.md).
+
+
+## Nutrient reference map — 16.10-B1 / 0.1.6-alpha
+
+Persian release name: **نقشهٔ شاخص‌های تغذیه‌ای**. The EU FIC label-only reference dataset remains 27 NRVs, strictly `NRV_LABELING` / `labeling_only`. A source audit of the actual 0.14.26 portable archive's `index.html` found 73 unique base nutrient IDs: 25 direct ID+unit matches, one reviewed synonym (EU `biotin` to app `vitaminB7`), and one missing app base indicator (`chloride`). Chromium is a direct ID+unit match. This evidence is limited to 0.14.26; the exact 0.14.27 HTML/ZIP was not available, so its status remains pending. Reference DB schema is 1.2.0; in-app Schema 8 is unchanged. No new portable application build was made.
+
+See [16.10-B1 mapping audit](docs/STAGES/16.10_B1_APPLICATION_MAPPING_AUDIT_FA.md), [acceptance report](docs/ACCEPTANCE-REPORT-16.10-B1-alpha.md), [reference registry](DataPacks/Nutrients/NUTRIENT_REFERENCE_DATABASE.json), and [schema](docs/NUTRIENT_REFERENCE_DATA_SCHEMA.json).
