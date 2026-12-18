@@ -38,11 +38,11 @@ jobs:
       - name: Build non-branded offline data packs
         shell: bash
         run: |
-          ARGS=()
           if [ "\${{ github.event.inputs.include_foundation || 'false' }}" = "true" ]; then
-            ARGS+=(--include-foundation)
+            python Tools/build_offline_databanks.py --out build/DataPacks --include-foundation
+          else
+            python Tools/build_offline_databanks.py --out build/DataPacks
           fi
-          python Tools/build_offline_databanks.py --out build/DataPacks "\${ARGS[@]}"
       - name: Verify generated data pack
         run: |
           python - <<'PY'
