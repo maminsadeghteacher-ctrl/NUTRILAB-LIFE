@@ -37,6 +37,9 @@ def has_branded_marker(description):
   upper=[t for t in tokens if len(t)>1 and t.isupper()]
   if len(tokens)>=2 and len(upper)>=2: return True
  return False
+CHAR={"a":"ا","b":"ب","c":"ک","d":"د","e":"ی","f":"ف","g":"گ","h":"ه","i":"ی","j":"ج","k":"ک","l":"ل","m":"م","n":"ن","o":"و","p":"پ","q":"ک","r":"ر","s":"س","t":"ت","u":"و","v":"و","w":"و","x":"کس","y":"ی","z":"ز"}
+def translit(s):
+ return "".join(CHAR.get(c,c if c in " -/" else "") for c in s.lower())
 def load_aliases(path):
  out=[]
  if path.exists():
