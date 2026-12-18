@@ -36,6 +36,8 @@ The full NUTRILAB-LIFE-Portable-0.14.20.zip is a separately assembled PC-only ap
 
 The staged Persian roadmap, deliverables, acceptance criteria, repository layout and per-stage handoff protocol are maintained in [`docs/ROADMAP_FA.md`](docs/ROADMAP_FA.md).
 
+The **AI Daily Import Studio (stage 16.9)** has a dedicated implementation specification at [`docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md`](docs/STAGES/16.9_AI_DAILY_IMPORT_STUDIO_FA.md), with the original full master prompt preserved at [`docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md`](docs/specs/AI_DAILY_IMPORT_STUDIO_MASTER_PROMPT_FA.md).
+
 ## Permanent product principles
 - **PC desktop only:** Windows PC is the sole official runtime and acceptance platform. Microsoft Edge and Google Chrome desktop are the target browsers. Android, iOS and phones are outside product scope.
 - Portable, offline-first operation; no network dependency at runtime.
