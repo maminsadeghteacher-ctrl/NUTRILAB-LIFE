@@ -81,7 +81,7 @@ def main():
         'format':'NUTRILAB-USDA-FOOD-INDEX','formatVersion':3,'language':'fa-IR',
         'recordCount':len(rows),'uniqueFdcIds':len(seen),'shards':len(set(x['shard'] for x in rows)),
         'fieldsPerRecord':'summary, provenance and normalized Persian/English search terms; full nutrient rows remain in named source shard',
-        'source':'USDA FoodData Central Foundation Foods, SR Legacy and FNDDS, unbranded rows only',
+        'source':'USDA FoodData Central; included source data types are enumerated per record and in dataTypes, unbranded rows only',
         'searchNormalization':'NFKC; Arabic/Persian letter variants, diacritics, tatweel, half-space and digits normalized; no transliteration'
         'license':'CC0 1.0','brandPolicy':'No branded dataType, brandedFoodCategory, or selected named-brand/restaurant records included by builder.',
         'nameQuality':dict(quality),'dataTypes':dict(types),'foods':rows
