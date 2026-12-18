@@ -1,0 +1,42 @@
+# NUTRILAB LIFE 0.14.25 — Automated Test Report
+
+Date: 2026-12-18  
+Internal schema: 8  
+Completed substage: 16.9-A — Daily Import Contract & Non-mutating Schema-8 Adapter  
+Status: Development preview; partial roadmap delivery.
+
+## Full automated suite
+
+Command: `bash Tests/test_syntax.sh`  
+Environment: Linux, Node.js v22.16.0, Python 3  
+Exit code: 0  
+Commands invoked: 49  
+PASS markers: 51  
+Failed commands: 0  
+JSON files parsed: 148  
+JSON Schema validation errors: 0
+
+The runner covers data ingestion, branded-food exclusion, USDA/Foundation/SR Legacy/FNDDS integrity, offline embedded catalog, Schema-8 migrations, backup/restore safeguards, offline storage, UI/static regression, nutrient reference schema/validator, Stage 16.10 analytics and Stage 16.9-A contract/adapter tests.
+
+## Stage 16.9-A checks
+
+- JSON Schema Draft 2020-12 meta-schema check passed.
+- Minimal and rich daily-import 1.0.0 fixtures passed.
+- Invalid UUID, unknown root property and out-of-range RPE were rejected.
+- Exact-ID-only food and supplement matching passed; name similarity does not silently select a record.
+- g/kg and ml/l conversions passed; mass-volume conversion requires positive density from the same catalog food.
+- Registered serving conversion requires the exact portion label.
+- Europe/Berlin overnight sleep was assigned to the wake-up date using timestamps.
+- Unknown food, unsupported hydration, unknown/unit-mismatched supplement, unsupported measurement, workout plan/actual, notes, day status and catalog proposals are preserved in staging.
+- Current Schema-8 data is not mutated.
+- `canCommit` remains false; no app-storage, transaction, audit-log or undo behavior is implemented in this substage.
+
+## UserData preservation
+
+Compared all UserData files to the 0.14.21 baseline portable archive: 16 baseline files, 16 current files, 0 missing, 0 extra and 0 changed SHA-256 values. No UserData was included in public GitHub publication.
+
+## Acceptance boundaries
+
+Schema 8 remains unchanged. No branded packaged-food data was added. Workout remains optional and disabled by default. The import adapter is not connected to application UI and cannot commit.
+
+Windows PowerShell, Microsoft Edge Desktop, Google Chrome Desktop, directory-permission round-trip and physical USB copy/save/reopen/restore were not performed in this Linux environment. These remain open. Passing automated tests do not mean the complete AI Daily Import Studio is finished.
