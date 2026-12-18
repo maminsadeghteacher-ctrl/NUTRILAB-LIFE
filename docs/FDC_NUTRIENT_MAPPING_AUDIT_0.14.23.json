@@ -1,0 +1,104 @@
+{
+  "format": "nutrilab.fdc-nutrient-mapping-audit",
+  "version": "1.0.0",
+  "appVersion": "0.14.23",
+  "internalSchemaVersion": 8,
+  "source": "USDA FoodData Central nutrient definitions shipped in Foundation Foods, SR Legacy and FNDDS datasets",
+  "coverage": {
+    "baseNutrientIds": 73,
+    "baselineMappingRows": 58,
+    "addedExactMappingRows": 9,
+    "totalMappingRows": 67,
+    "uniqueMappedBaseNutrientIds": 66,
+    "unmappedBaseNutrientIds": 7
+  },
+  "exactAdditions": [
+    {
+      "fdcNutrientNumber": 209,
+      "sourceName": "Starch",
+      "nutrilabCode": "starch",
+      "sourceUnit": "g",
+      "targetUnit": "g"
+    },
+    {
+      "fdcNutrientNumber": 221,
+      "sourceName": "Alcohol, ethyl",
+      "nutrilabCode": "alcohol",
+      "sourceUnit": "g",
+      "targetUnit": "g"
+    },
+    {
+      "fdcNutrientNumber": 262,
+      "sourceName": "Caffeine",
+      "nutrilabCode": "caffeine",
+      "sourceUnit": "mg",
+      "targetUnit": "mg"
+    },
+    {
+      "fdcNutrientNumber": 313,
+      "sourceName": "Fluoride, F",
+      "nutrilabCode": "fluoride",
+      "sourceUnit": "µg",
+      "targetUnit": "mg",
+      "conversion": "value / 1000"
+    },
+    {
+      "fdcNutrientNumber": 316,
+      "sourceName": "Molybdenum, Mo",
+      "nutrilabCode": "molybdenum",
+      "sourceUnit": "µg",
+      "targetUnit": "µg"
+    },
+    {
+      "fdcNutrientNumber": 431,
+      "sourceName": "Folic acid",
+      "nutrilabCode": "folicAcid",
+      "sourceUnit": "µg",
+      "targetUnit": "µg"
+    },
+    {
+      "fdcNutrientNumber": 605,
+      "sourceName": "Fatty acids, total trans",
+      "nutrilabCode": "transFat",
+      "sourceUnit": "g",
+      "targetUnit": "g"
+    },
+    {
+      "fdcNutrientNumber": 621,
+      "sourceName": "PUFA 22:6 n-3 (DHA)",
+      "nutrilabCode": "dha",
+      "sourceUnit": "g",
+      "targetUnit": "g"
+    },
+    {
+      "fdcNutrientNumber": 629,
+      "sourceName": "PUFA 20:5 n-3 (EPA)",
+      "nutrilabCode": "epa",
+      "sourceUnit": "g",
+      "targetUnit": "g"
+    }
+  ],
+  "intentionallyUnmapped": [
+    "chromium",
+    "omega3",
+    "omega6",
+    "glutamine",
+    "carotenoids",
+    "polyphenols",
+    "flavonoids"
+  ],
+  "policy": {
+    "exactDefinitionOnly": true,
+    "neverInferTotalsFromComponents": true,
+    "neverZeroFillMissingValues": true,
+    "preserveSourceValuesAndUnits": true,
+    "unitConversionsMustBeExplicitAndTested": true
+  },
+  "verification": {
+    "tests": [
+      "Tests/test_fdc_import.cjs",
+      "Tests/test_stage16_10_reference_contract.py"
+    ],
+    "testRun": "0.14.23 automated local suite"
+  }
+}
