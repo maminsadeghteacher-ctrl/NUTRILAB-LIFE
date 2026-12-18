@@ -4,9 +4,8 @@
 
 ## Data scope
 - Branded packaged-food products are intentionally excluded.
-- USDA Foundation Foods 2026-10 baseline: 424 source records in the current portable build.
-- USDA SR Legacy: official unbranded food-composition data (7,793 source foods), prepared by GitHub Actions into offline JSON shards.
-- USDA FNDDS 2021–2023: official survey foods (about 5,432 source food records), prepared into offline JSON shards.
+- USDA Foundation Foods 2026-10, SR Legacy and FNDDS are included in every successful offline data build; exact post-filter unique counts are recorded in the generated `DataPacks/manifest.json`.
+- Food counts are never copied from upstream headline totals: the manifest records the exact imported, non-branded, unique FDC IDs for each source.
 - Free Exercise DB: 887 unique exercise records with Persian labels, source IDs and provenance. English source names/instructions are preserved; images are excluded because image rights are not verified.
 - Persian names are tagged by localization quality; transliterations are not presented as professionally reviewed translations.
 
