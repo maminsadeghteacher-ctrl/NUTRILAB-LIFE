@@ -1,0 +1,26 @@
+# Private user data — never commit to public GitHub
+UserData/**
+!UserData/.gitkeep
+**/nutrilab-data.json
+**/profile.json
+**/diary.json
+**/measurements.json
+**/sleep.json
+**/water.json
+**/supplements.json
+**/supplement-intake.json
+**/workouts.json
+**/Backups/**
+**/Logs/**
+*.backup.json
+*.local.json
+.env
+.env.*
+
+# Local build artifacts
+build_import*/
+*.zip
+*.sha256
+*.log
+.DS_Store
+Thumbs.db
