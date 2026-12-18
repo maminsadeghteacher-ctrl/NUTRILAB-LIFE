@@ -24,3 +24,7 @@ GitHub Actions workflow **Build offline food and exercise databases** downloads 
 - USDA FoodData Central: https://fdc.nal.usda.gov/ — public domain / CC0.
 - Free Exercise DB: https://github.com/yuhonas/free-exercise-db — exercise text under Unlicense.
 - CIQUAL 2025 is a planned additional source and will only be included with its attribution/license text and original source version.
+
+## Project roadmap
+
+The staged Persian roadmap, deliverables, acceptance criteria, repository layout and per-stage handoff protocol are maintained in [`docs/ROADMAP_FA.md`](docs/ROADMAP_FA.md).
