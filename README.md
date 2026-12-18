@@ -76,3 +76,14 @@ See [the stage report](docs/STAGES/16.10_B_EU_FIC_LABEL_NRV_FA.md), [acceptance 
 Persian release name: **نقشهٔ شاخص‌های تغذیه‌ای**. The EU FIC label-only reference dataset remains 27 NRVs, strictly `NRV_LABELING` / `labeling_only`. A source audit of the actual 0.14.26 portable archive's `index.html` found 73 unique base nutrient IDs: 25 direct ID+unit matches, one reviewed synonym (EU `biotin` to app `vitaminB7`), and one missing app base indicator (`chloride`). Chromium is a direct ID+unit match. This evidence is limited to 0.14.26; the exact 0.14.27 HTML/ZIP was not available, so its status remains pending. Reference DB schema is 1.2.0; in-app Schema 8 is unchanged. No new portable application build was made.
 
 See [16.10-B1 mapping audit](docs/STAGES/16.10_B1_APPLICATION_MAPPING_AUDIT_FA.md), [acceptance report](docs/ACCEPTANCE-REPORT-16.10-B1-alpha.md), [reference registry](DataPacks/Nutrients/NUTRIENT_REFERENCE_DATABASE.json), and [schema](docs/NUTRIENT_REFERENCE_DATA_SCHEMA.json).
+
+
+## Product flagship — خوراک‌یار هوشمند
+
+**خوراک‌یار هوشمند (AI Food Intelligence · Workout Analyzer · Daily Nutrition Balance) اولویت P0 و مهم‌ترین قابلیت NUTRILAB LIFE است.** هدف، تبدیل گزارش آزاد غذا، نوشیدنی، تمرین و فعالیت روزانه به داده ساختاریافته، محاسبه محلی با موتور موجود و ترازنامه شفاف دریافت در برابر نیاز/هدف معتبر است. AI از طریق Prompt Builder و تبادل دستی JSON با ChatGPT استفاده می‌شود؛ برنامه برای کارکرد معمول به AI API یا اینترنت وابسته نیست.
+
+- [پرامپت مادر رسمی نسخه 1.0](docs/specs/AI_FOOD_INTELLIGENCE_WORKOUT_DAILY_BALANCE_MASTER_PROMPT_FA.md)
+- [ماتریس ممیزی و نقشه اجرای A تا I](docs/STAGES/16.10_AI_FOOD_INTELLIGENCE_MASTER_PLAN_FA.md)
+- [نقشه راه رسمی](docs/ROADMAP_FA.md)
+
+مرحله 16.9 زیرساخت دریافت و ثبت امن این جریان است؛ مرحله 16.10 تجربه مرکزی خوراک‌یار و ترازنامه روزانه را می‌سازد. موتور مواد مغذی و Schema 8 باید حفظ شوند؛ داده ناموجود صفر نیست؛ پروفایل AI منبع مرجع نیست؛ NRV برچسبی EU FIC معیار کفایت تغذیه‌ای نیست. این ثبت راهبردی به معنی ادغام این قابلیت در HTML یا انتشار Portable جدید نیست.
