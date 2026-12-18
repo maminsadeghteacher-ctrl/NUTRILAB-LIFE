@@ -14,7 +14,7 @@
 | 16.7 | Life Analytics & Health Calendar | `docs/STAGE-16.7-HEALTH-CALENDAR-ANALYTICS.md` در بسته Portable | پیاده‌سازی پایه؛ ممیزی و پذیرش باقی |
 | 16.8 | Design System, Muscle Map & UX | `docs/STAGE-16.8-MUSCLE-MAP.md` و `docs/STAGE-15.2-ACCESSIBILITY.md` در بسته Portable | نیمه‌کامل؛ ممیزی سراسری لازم |
 | 16.9 | AI Daily Import Studio | `docs/STAGES/16.9_A_CONTRACT_ADAPTER_FA.md`، `docs/STAGES/16.9_B_PROMPT_FILE_PARSER_VALIDATOR_FA.md` و `docs/STAGES/16.9_C_PREVIEW_INSPECTOR_CONFLICT_RESOLVER_FA.md` به‌همراه پرامپت اصلی | A/B/C در 0.14.27 تکمیل/آزمون‌شده؛ D/E و پذیرش دسکتاپ باز، Commit غیرفعال |
-| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | فاز A و بخشی از B در 0.14.23؛ نگاشت FDC به 66/73 رسیده؛ مرجع عددی و تحلیل کامل باز |
+| 16.10 | Nutrient Intelligence & Body Needs Monitor | `docs/specs/NUTRIENT_INTELLIGENCE_BODY_NEEDS_MASTER_PROMPT_FA.md` و `docs/STAGES/16.10_NUTRIENT_INTELLIGENCE_FA.md` | A و تحلیل داشبورد/روند تا 0.14.24؛ ممیزی B0 و منبع نامزد Health Canada در بانک 0.1.3-alpha؛ هنوز صفر مقدار عددی تأییدشده؛ تحلیل علمی type-aware باز |
 | 17.0 | Comprehensive QA & Release 1.0 | `docs/ROADMAP_FA.md` و `docs/DEVICE-ACCEPTANCE-CHECKLIST_FA.md` | آغاز نشده؛ Windows PC/Edge/Chrome/USB باز |
 
 ## اسناد اصلی پرامپت
@@ -30,3 +30,6 @@
 4. اسناد قبلی حذف نشوند؛ اصلاحات مهم نسخه‌گذاری یا در تاریخچه تغییرات ثبت شوند.
 5. اطلاعات شخصی و UserData در GitHub عمومی قرار نمی‌گیرند.
 6. پایان هر فاز باید Commit، تست واقعی، موارد اجرا‌نشده و گزارش تحویل داشته باشد.
+
+### ثبت زیرفاز 16.10-B0 — «مرجع‌بان تغذیه»
+منبع نامزد Health Canada DRI با مجوز اعلام‌شده OGL-Canada به فهرست منابع اضافه شد. به‌دلیل استثنای حقوق ثالث و ارجاع به گزارش‌های National Academies، تا بررسی ردیف/گزارش هیچ عددی منتشر نمی‌شود. ابزار اعتبارسنجی بانک و آزمون‌های CI نیز اضافه شده‌اند. این ثبت مستندات/بانک است، نه نسخه اجرایی Portable.
