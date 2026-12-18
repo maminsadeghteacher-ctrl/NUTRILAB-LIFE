@@ -30,7 +30,12 @@ GitHub Actions workflow **Build offline food and exercise databases** downloads 
 ## Verified data build and portable application — 2026-12-18
 The latest successful GitHub Actions build after named-brand filter updates (commit 355002e1ab2e149ff0fe604202dcfaeaa85348c7, run [50313304851](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50313304851)) produced **12,480 unique unbranded USDA food records**: 424 Foundation, 6,793 SR Legacy and 5,263 FNDDS. The generated source pack contains 126 source JSON shards. The portable app's embedded SR/FNDDS search index contains 12,056 rows in 121 gzip shards; Foundation is a separate 424-row seed. The exercise library contains 887 records. The Persian food dictionary has 332 matching patterns; these are not food-record counts. CI passed the dictionary/normalizer tests and build/integrity steps.
 
-The full NUTRILAB-LIFE-Portable-0.14.21.zip is a separately assembled PC-only application package delivered as a conversation artifact; it is not a GitHub Release asset. Its SHA-256 is `e2fdb4f2a5d33b435c638b7c677d3de190db64b5c92475cde650540776588c4f`. It contains the partial Stage 16.10-A dashboard and metadata-only nutrient reference registry; internal Schema remains 8.
+The full NUTRILAB-LIFE-Portable-0.14.23.zip is a separately assembled PC-only application package delivered as a conversation artifact; it is not a GitHub Release asset. It contains the partial Stage 16.10-A/B nutrient dashboard and metadata-only reference registry; internal Schema remains 8. The local automated suite passed 46 commands with 48 PASS markers. Physical Windows/Edge/Chrome/USB acceptance remains open. See [the 0.14.23 acceptance report](docs/ACCEPTANCE-REPORT-0.14.23.md).
+
+
+
+## USDA nutrient mapping audit — 0.14.23
+The portable build maps 66 of 73 base nutrient IDs through 67 direct FDC mapping rows. Nine exact additions (starch, ethanol, caffeine, fluoride, molybdenum, folic acid, total trans fatty acids, DHA and EPA) include tested unit handling. Seven scientifically non-equivalent IDs remain deliberately unmapped. See [the mapping audit](docs/NUTRIENT_MAPPING_AUDIT_FA.md) and [machine-readable audit record](docs/FDC_NUTRIENT_MAPPING_AUDIT_0.14.23.json). Missing source nutrients remain unknown; no medical deficiency diagnosis or numeric nutrient-reference value is generated from incomplete data.
 
 ## Project roadmap
 
