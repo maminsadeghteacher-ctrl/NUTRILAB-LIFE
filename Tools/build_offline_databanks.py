@@ -65,7 +65,7 @@ def process(key,zip_path,out,aliases):
     (target/f"USDA_{key.upper()}_{shard:03d}.json").write_text(json.dumps({root:rows},ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     rows=[]
   with z.open(member) as f:
-   for row in ijson.items(f,root+".item"):
+   for row in ijson.items(f,root+".item",use_float=True):
     if not isinstance(row,dict) or not row.get("fdcId"):continue
     data_type=str(row.get("dataType") or dtype)
     if "brand" in data_type.lower() or row.get("brandedFoodCategory"): continue
