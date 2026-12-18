@@ -1,0 +1,37 @@
+NUTRILAB LIFE 0.14.26 — AUTOMATED TEST REPORT
+Date: 2026-12-18
+Internal Schema: 8
+Current substage: 16.9-B — Prompt Builder, JSON file parsing and offline validation
+Environment: Linux, Node.js v22.16.0 and Python 3
+
+FULL TEST SUITE
+Command: bash Tests/test_syntax.sh
+Exit code: 0
+Test commands invoked by runner: 51
+PASS markers: 53
+Failed commands: 0
+JSON files parsed: 148
+JSON parse errors: 0
+JSON Schema meta-validation errors: 0
+
+The complete suite includes USDA/Foundation/SR Legacy/FNDDS data integrity and branded-food exclusion; exercise source integrity; Schema 3-8 migration fixtures; offline storage and backup/restore guards; food import and recipe calculations; application UI contracts; Stage 16.10 nutrient analytics; Stage 16.9-A contract/adapter; and Stage 16.9-B runtime/UI integration tests.
+
+STAGE 16.9-B TESTS
+- Draft 2020-12 daily-import schema object embedded in runtime is byte-for-byte structurally equal to the maintained schema JSON file.
+- Valid minimal contract passes; unknown root properties, malformed UUID, invalid date, invalid time and non-positive quantities are rejected.
+- Nullable sleep and valid ISO timestamps with offsets are accepted; impossible calendar date/time values are rejected.
+- Prompt Builder carries selected date range, IANA timezone, selected domains, stable batch ID and complete JSON Schema 1.0.0; it does not create AI API calls.
+- Workout prompts are omitted when workout scope is not selected.
+- JSON parser accepts valid .json, rejects non-JSON extension, empty file, invalid JSON and files above 5 MiB.
+- Invalid contract content is not returned as an import draft.
+- Schema-8 adapter runs without mutating the supplied current-data object and keeps canCommit=false.
+- UI route, navigation, file picker, drag/drop, clear action, Prompt Builder actions, 5 MiB limit, no external scripts and no local persistence APIs are checked.
+- Embedded adapter/runtime copies match their separately maintained DataContracts source files.
+
+USERDATA PRESERVATION
+Compared every file in UserData to the 0.14.21 baseline portable archive: 16 baseline files, 16 current files, 0 missing, 0 extra and 0 changed SHA-256 values. No UserData is included in public GitHub publication.
+
+ACCEPTANCE BOUNDARIES
+Schema 8 remains unchanged. Workout remains optional and disabled by default. Branded packaged-food products remain excluded. Stage 16.9-B is an offline Prompt Builder/parser/validator and in-memory draft preview only. No commit, write to diary, catalog mutation, supplement inventory adjustment, audit log or undo is implemented in this substage.
+
+Windows PowerShell execution, actual Microsoft Edge Desktop and Google Chrome Desktop UI interaction, File System Access permission round-trip, physical USB copy/save/reopen/restore and browser visual acceptance were not performed. The earlier Chromium/Playwright attempt on this environment was blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR); this is not a browser PASS. Passing automated tests do not mean the complete AI Daily Import Studio or release 1.0 is finished.
