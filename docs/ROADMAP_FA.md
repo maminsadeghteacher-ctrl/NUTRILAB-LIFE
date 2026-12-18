@@ -241,5 +241,5 @@ NUTRILAB-LIFE/
 - شش سامانه قبلی metadata-only حفظ شدند و EU FIC سامانه هفتم شد. 27 مقدار Annex XIII Part A با نوع `EU_FIC / NRV_LABELING` اضافه شدند؛ نقش `labeling_only` مانع ورود آن‌ها به تحلیل کفایت است.
 - 26 شناسه مقصد pending-app-id-validation و Chromium unmapped مانده است؛ هیچ اتصال به 73 شناسه داخلی ادعا نشده است.
 - Schema مستقل بانک مرجع 1.1.0 شد؛ Schema داخلی برنامه 8 تغییری نکرد. کلید canonical `rights` و کلید تاریخی `rightsPolicy` هر دو پوشش داده شدند.
-- آزمون محلی نمونه مفسر: 22 PASS؛ آزمون بانک/سازنده/Schema: 6 PASS؛ صفر شکست. CI پس از commit جداگانه راستی‌آزمایی می‌شود.
+- آزمون محلی نمونه مفسر: 22 PASS؛ آزمون بانک/سازنده/Schema: 6 PASS؛ صفر شکست. هر دو GitHub Actions روی commit `1aeae9ba907c380f6cd6645918ecb1428c545afd` موفق شدند: [Workflow جدید بانک/مفسر](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50363145220) و [Workflow سازگاری B0](https://github.com/maminsadeghteacher-ctrl/NUTRILAB-LIFE/actions/runs/50363145276).
 - این کار فقط بانک عمومی/قرارداد/ابزارها را به‌روز می‌کند، نه HTML برنامه؛ فایل اجرایی Portable 0.14.27 در این نوبت در دسترس نبود و نسخه Portable تازه ساخته نشده است.
